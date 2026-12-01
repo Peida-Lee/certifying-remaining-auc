@@ -1,0 +1,850 @@
+{
+  "protocol": {
+    "target": "Finite-registry decision that every scoring rule on the frozen states can improve AUC by at most the declared tolerance.",
+    "tolerance": "0.01",
+    "alpha": "0.05",
+    "minimum_stopping_power": "0.8",
+    "budget_unit": "Reference labels in one fixed audit. No pilot labels are used.",
+    "allocation": "The same capacity-proportional fixed allocations are supplied to every method.",
+    "alternative": "All admissible reference tables whose exact headroom is at or below the tolerance.",
+    "additional_power_slice": "Among these tables, those attaining the largest headroom no greater than the tolerance.",
+    "designs": [
+      {
+        "name": "two_unequal_states",
+        "population": [
+          11,
+          12
+        ],
+        "frozen_score": [
+          0,
+          1
+        ],
+        "known_case_total": null,
+        "labels": [
+          9,
+          14,
+          18,
+          21,
+          23
+        ]
+      },
+      {
+        "name": "three_diffuse_states",
+        "population": [
+          7,
+          8,
+          9
+        ],
+        "frozen_score": [
+          0,
+          1,
+          2
+        ],
+        "known_case_total": null,
+        "labels": [
+          10,
+          14,
+          18,
+          22,
+          24
+        ]
+      },
+      {
+        "name": "rare_state_known_total",
+        "population": [
+          3,
+          9,
+          14
+        ],
+        "frozen_score": [
+          0,
+          1,
+          2
+        ],
+        "known_case_total": 5,
+        "labels": [
+          10,
+          16,
+          20,
+          24,
+          26
+        ]
+      }
+    ]
+  },
+  "studies": [
+    {
+      "design": {
+        "name": "two_unequal_states",
+        "population": [
+          11,
+          12
+        ],
+        "frozen_score": [
+          0,
+          1
+        ],
+        "known_case_total": null,
+        "labels": [
+          9,
+          14,
+          18,
+          21,
+          23
+        ]
+      },
+      "null_tables": 77,
+      "stop_tables": 77,
+      "nearest_stop_gain": "0",
+      "nearest_nonstop_gain": "1/42",
+      "first_tested_budget_meeting_minimum_power": {
+        "direct": 23,
+        "hybrid": 23,
+        "profile_likelihood": 23,
+        "randomized_minimax": 23
+      },
+      "budgets": [
+        {
+          "labels": 9,
+          "draws": [
+            4,
+            5
+          ],
+          "possible_observations": 30,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "1/8712",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "1/8712",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "217/6534",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "32396324743/412316860416",
+          "minimax_power_upper": "3538542564362533/45035996273704960"
+        },
+        {
+          "labels": 14,
+          "draws": [
+            7,
+            7
+          ],
+          "possible_observations": 64,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "7/3267",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "7/32670",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "203/5445",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "67883121/536870912",
+          "minimax_power_upper": "44981142779040747167628938723809351012951507/355744797673825913221489228163330987828183040"
+        },
+        {
+          "labels": 18,
+          "draws": [
+            9,
+            9
+          ],
+          "possible_observations": 100,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "9/3025",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "9/3025",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "9/242",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "66968797769/377957122048",
+          "minimax_power_upper": "92767020423850369407905010060275981/523556599902261735016173254758891520"
+        },
+        {
+          "labels": 21,
+          "draws": [
+            10,
+            11
+          ],
+          "possible_observations": 132,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "3883040887/12884901888",
+          "minimax_power_upper": "3583063863535967447/11889503016258109440"
+        },
+        {
+          "labels": 23,
+          "draws": [
+            11,
+            12
+          ],
+          "possible_observations": 154,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "1",
+          "minimax_power_upper": "1"
+        }
+      ]
+    },
+    {
+      "design": {
+        "name": "three_diffuse_states",
+        "population": [
+          7,
+          8,
+          9
+        ],
+        "frozen_score": [
+          0,
+          1,
+          2
+        ],
+        "known_case_total": null,
+        "labels": [
+          10,
+          14,
+          18,
+          22,
+          24
+        ]
+      },
+      "null_tables": 584,
+      "stop_tables": 134,
+      "nearest_stop_gain": "1/108",
+      "nearest_nonstop_gain": "1/95",
+      "first_tested_budget_meeting_minimum_power": {
+        "direct": 24,
+        "hybrid": 24,
+        "profile_likelihood": 24,
+        "randomized_minimax": 24
+      },
+      "budgets": [
+        {
+          "labels": 10,
+          "draws": [
+            3,
+            3,
+            4
+          ],
+          "possible_observations": 80,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            }
+          },
+          "minimax_power_lower": "16403477903/309237645312",
+          "minimax_power_upper": "1783075091224904482063389846534836235010397/33614453333917979482989466416267193661521920"
+        },
+        {
+          "labels": 14,
+          "draws": [
+            4,
+            5,
+            5
+          ],
+          "possible_observations": 180,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "5/294",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            }
+          },
+          "minimax_power_lower": "14166442289/240518168576",
+          "minimax_power_upper": "7492702813011909684960174318078701/127211273034103279547113740959744000"
+        },
+        {
+          "labels": 18,
+          "draws": [
+            5,
+            6,
+            7
+          ],
+          "possible_observations": 336,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "0",
+              "maximum_near_threshold_power": "0"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "9/196",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "5/84",
+              "maximum_near_threshold_power": "5/84"
+            }
+          },
+          "minimax_power_lower": "40807069951/618475290624",
+          "minimax_power_upper": "95087364859708913/1441151880758558720"
+        },
+        {
+          "labels": 22,
+          "draws": [
+            7,
+            7,
+            8
+          ],
+          "possible_observations": 576,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "35/72",
+              "maximum_near_threshold_power": "35/72"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "35/72",
+              "maximum_near_threshold_power": "35/72"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "35/72",
+              "maximum_near_threshold_power": "35/72"
+            }
+          },
+          "minimax_power_lower": "2748779069/34359738368",
+          "minimax_power_upper": "28823037615171189/360287970189639680"
+        },
+        {
+          "labels": 24,
+          "draws": [
+            7,
+            8,
+            9
+          ],
+          "possible_observations": 718,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                1
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "1",
+          "minimax_power_upper": "1"
+        }
+      ]
+    },
+    {
+      "design": {
+        "name": "rare_state_known_total",
+        "population": [
+          3,
+          9,
+          14
+        ],
+        "frozen_score": [
+          0,
+          1,
+          2
+        ],
+        "known_case_total": 5,
+        "labels": [
+          10,
+          16,
+          20,
+          24,
+          26
+        ]
+      },
+      "null_tables": 15,
+      "stop_tables": 3,
+      "nearest_stop_gain": "1/105",
+      "nearest_nonstop_gain": "11/105",
+      "first_tested_budget_meeting_minimum_power": {
+        "direct": 24,
+        "hybrid": 24,
+        "profile_likelihood": 24,
+        "randomized_minimax": 24
+      },
+      "budgets": [
+        {
+          "labels": 10,
+          "draws": [
+            1,
+            4,
+            5
+          ],
+          "possible_observations": 35,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "10/3003",
+              "minimum_power": "25/9009",
+              "least_favorable_stop_table": [
+                0,
+                1,
+                4
+              ],
+              "minimum_near_threshold_power": "5/1092",
+              "maximum_near_threshold_power": "5/1092"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "0",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "5/1092",
+              "maximum_near_threshold_power": "5/1092"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "20/2457",
+              "minimum_power": "5/252",
+              "least_favorable_stop_table": [
+                0,
+                2,
+                3
+              ],
+              "minimum_near_threshold_power": "5/252",
+              "maximum_near_threshold_power": "5/252"
+            }
+          },
+          "minimax_power_lower": "26436330258125/225125005787136",
+          "minimax_power_upper": "31763074563479242609/270486193619871989760"
+        },
+        {
+          "labels": 16,
+          "draws": [
+            2,
+            5,
+            9
+          ],
+          "possible_observations": 46,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "9/143",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "5/78",
+              "maximum_near_threshold_power": "5/78"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "9/143",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "5/78",
+              "maximum_near_threshold_power": "5/78"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "5/117",
+              "minimum_power": "5/26",
+              "least_favorable_stop_table": [
+                0,
+                2,
+                3
+              ],
+              "minimum_near_threshold_power": "5/26",
+              "maximum_near_threshold_power": "5/26"
+            }
+          },
+          "minimax_power_lower": "757882770765/3126736191488",
+          "minimax_power_upper": "250329770537621922221/1032765466548602142720"
+        },
+        {
+          "labels": 20,
+          "draws": [
+            2,
+            7,
+            11
+          ],
+          "possible_observations": 46,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "3/13",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "55/208",
+              "maximum_near_threshold_power": "55/208"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "3/13",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "55/208",
+              "maximum_near_threshold_power": "55/208"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "3/13",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "55/208",
+              "maximum_near_threshold_power": "55/208"
+            }
+          },
+          "minimax_power_lower": "421303253525/1099511627776",
+          "minimax_power_upper": "448671112876785677/1170935903116328960"
+        },
+        {
+          "labels": 24,
+          "draws": [
+            3,
+            8,
+            13
+          ],
+          "possible_observations": 42,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "5/6",
+              "least_favorable_stop_table": [
+                0,
+                2,
+                3
+              ],
+              "minimum_near_threshold_power": "5/6",
+              "maximum_near_threshold_power": "5/6"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "5/6",
+              "least_favorable_stop_table": [
+                0,
+                2,
+                3
+              ],
+              "minimum_near_threshold_power": "5/6",
+              "maximum_near_threshold_power": "5/6"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "5/6",
+              "least_favorable_stop_table": [
+                0,
+                2,
+                3
+              ],
+              "minimum_near_threshold_power": "5/6",
+              "maximum_near_threshold_power": "5/6"
+            }
+          },
+          "minimax_power_lower": "88905823027/103079215104",
+          "minimax_power_upper": "543809655004987403/630503947831869440"
+        },
+        {
+          "labels": 26,
+          "draws": [
+            3,
+            9,
+            14
+          ],
+          "possible_observations": 18,
+          "methods": {
+            "direct": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "hybrid": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            },
+            "profile_likelihood": {
+              "worst_false_stop": "0",
+              "minimum_power": "1",
+              "least_favorable_stop_table": [
+                0,
+                0,
+                5
+              ],
+              "minimum_near_threshold_power": "1",
+              "maximum_near_threshold_power": "1"
+            }
+          },
+          "minimax_power_lower": "1",
+          "minimax_power_upper": "1"
+        }
+      ]
+    }
+  ]
+}

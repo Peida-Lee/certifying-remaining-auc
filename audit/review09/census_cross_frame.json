@@ -1,0 +1,56 @@
+{
+  "design": "Retrospective disjoint-frame evaluation within the public Census release.",
+  "incumbent_model": "sparse_relative_direction_pair_odds",
+  "fit": 0,
+  "training_people": 1400,
+  "audit_people": 450,
+  "prior_count": 16,
+  "calibration": [
+    -0.18660356863374158,
+    0.15825373414313978
+  ],
+  "audit_people_with_seen_patterns": 399,
+  "incumbent_auc": 0.74505,
+  "challenger_auc": 0.7525,
+  "challenger_gain": 0.00745,
+  "challenger_gain_fraction": "149/20000",
+  "finite_oracle": {
+    "distinct_states": 150,
+    "singletons": 89,
+    "oracle_auc": 0.9058,
+    "frozen_auc": 0.74505,
+    "headroom": 0.16075,
+    "headroom_fraction": "643/4000"
+  },
+  "reveal_seed": 2611261645,
+  "reveals": {
+    "0.5": {
+      "verified": 225,
+      "gain_interval": [
+        -0.07985000000000002,
+        0.11550000000000002
+      ]
+    },
+    "0.75": {
+      "verified": 338,
+      "gain_interval": [
+        -0.037700000000000004,
+        0.05985000000000001
+      ]
+    },
+    "0.9": {
+      "verified": 405,
+      "gain_interval": [
+        -0.013750000000000002,
+        0.026300000000000004
+      ]
+    },
+    "1.0": {
+      "verified": 450,
+      "gain_interval": [
+        0.007449999999999999,
+        0.007450000000000001
+      ]
+    }
+  }
+}

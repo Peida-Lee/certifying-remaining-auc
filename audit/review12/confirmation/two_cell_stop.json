@@ -1,0 +1,406 @@
+{
+  "total_population": 7680,
+  "base_labels": 6587,
+  "two_cell_capacity": [
+    589,
+    504
+  ],
+  "known_subtotal": 202,
+  "possible_first_cell_counts": [
+    0,
+    202
+  ],
+  "certifiable_first_cell_counts": [
+    83,
+    202
+  ],
+  "evaluation_tables": {
+    "above": {
+      "first_cell_cases": 82,
+      "headroom": "77/7680"
+    },
+    "below": {
+      "first_cell_cases": 90,
+      "headroom": "23/2560"
+    },
+    "lower_null_boundary": {
+      "first_cell_cases": 82,
+      "headroom": "77/7680"
+    }
+  },
+  "results": [
+    {
+      "fraction_of_two_cells": "0.40",
+      "two_cell_labels": [
+        235,
+        202
+      ],
+      "total_labels": 7024,
+      "maximum_null_tail_upper": 0.040526004546072705,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.040526004546072705,
+          "projection": 0.019712450487805584
+        },
+        "below": {
+          "tail_test": 0.237215473372998,
+          "projection": 0.11037712295842247
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.040526004546072705,
+          "projection": 0.019712450487805584
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.60",
+      "two_cell_labels": [
+        354,
+        302
+      ],
+      "total_labels": 7243,
+      "maximum_null_tail_upper": 0.037202065918446825,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.037202065918446825,
+          "projection": 0.018587622414407357
+        },
+        "below": {
+          "tail_test": 0.40425869801528547,
+          "projection": 0.213578504014763
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.037202065918446825,
+          "projection": 0.018587622414407357
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.80",
+      "two_cell_labels": [
+        471,
+        403
+      ],
+      "total_labels": 7461,
+      "maximum_null_tail_upper": 0.04050052744740225,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.04050052744740225,
+          "projection": 0.013648767897034295
+        },
+        "below": {
+          "tail_test": 0.7779640101966139,
+          "projection": 0.47184615438940586
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.04050052744740225,
+          "projection": 0.013648767897034295
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.81",
+      "two_cell_labels": [
+        477,
+        408
+      ],
+      "total_labels": 7472,
+      "maximum_null_tail_upper": 0.04947865508812913,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.04947865508812913,
+          "projection": 0.023197598085147077
+        },
+        "below": {
+          "tail_test": 0.8266362940744125,
+          "projection": 0.5903011028959257
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.04947865508812913,
+          "projection": 0.023197598085147077
+        }
+      },
+      "inversion_check": {
+        "exact_miscoverage_max": 0.04993286285421455,
+        "true_tables": 203,
+        "distinct_endpoint_values": 160
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.82",
+      "two_cell_labels": [
+        483,
+        413
+      ],
+      "total_labels": 7483,
+      "maximum_null_tail_upper": 0.039383357515107915,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.039383357515107915,
+          "projection": 0.017488831390109157
+        },
+        "below": {
+          "tail_test": 0.8215821121887084,
+          "projection": 0.574183305340866
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.039383357515107915,
+          "projection": 0.017488831390109157
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.83",
+      "two_cell_labels": [
+        489,
+        418
+      ],
+      "total_labels": 7494,
+      "maximum_null_tail_upper": 0.048158431934867046,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.048158431934867046,
+          "projection": 0.012722492658112186
+        },
+        "below": {
+          "tail_test": 0.8665407846653523,
+          "projection": 0.5571776142928678
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.048158431934867046,
+          "projection": 0.012722492658112186
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.84",
+      "two_cell_labels": [
+        495,
+        423
+      ],
+      "total_labels": 7505,
+      "maximum_null_tail_upper": 0.037486423934952676,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.037486423934952676,
+          "projection": 0.02204704751814884
+        },
+        "below": {
+          "tail_test": 0.863517112109362,
+          "projection": 0.6800241391098616
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.037486423934952676,
+          "projection": 0.02204704751814884
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.85",
+      "two_cell_labels": [
+        501,
+        428
+      ],
+      "total_labels": 7516,
+      "maximum_null_tail_upper": 0.04587501503366913,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.04587501503366913,
+          "projection": 0.01570892480487776
+        },
+        "below": {
+          "tail_test": 0.903566483250819,
+          "projection": 0.6656620314386603
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.04587501503366913,
+          "projection": 0.01570892480487776
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.86",
+      "two_cell_labels": [
+        507,
+        433
+      ],
+      "total_labels": 7527,
+      "maximum_null_tail_upper": 0.03465427970334971,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.03465427970334971,
+          "projection": 0.01059834417201706
+        },
+        "below": {
+          "tail_test": 0.9025918571811863,
+          "projection": 0.6506209751957825
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.03465427970334971,
+          "projection": 0.01059834417201706
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.87",
+      "two_cell_labels": [
+        512,
+        439
+      ],
+      "total_labels": 7538,
+      "maximum_null_tail_upper": 0.03480210313160101,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.03480210313160101,
+          "projection": 0.01609701387028245
+        },
+        "below": {
+          "tail_test": 0.9249574714459914,
+          "projection": 0.7488979225200281
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.03480210313160101,
+          "projection": 0.01609701387028245
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.88",
+      "two_cell_labels": [
+        518,
+        444
+      ],
+      "total_labels": 7549,
+      "maximum_null_tail_upper": 0.042541249715498095,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.042541249715498095,
+          "projection": 0.016612670360685738
+        },
+        "below": {
+          "tail_test": 0.9539062280555304,
+          "projection": 0.7874334406133298
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.042541249715498095,
+          "projection": 0.016612670360685738
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.89",
+      "two_cell_labels": [
+        524,
+        449
+      ],
+      "total_labels": 7560,
+      "maximum_null_tail_upper": 0.030108587188909623,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.030108587188909623,
+          "projection": 0.01853544416649434
+        },
+        "below": {
+          "tail_test": 0.9555245079632705,
+          "projection": 0.8479628380904229
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.030108587188909623,
+          "projection": 0.01853544416649434
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.90",
+      "two_cell_labels": [
+        530,
+        454
+      ],
+      "total_labels": 7571,
+      "maximum_null_tail_upper": 0.03662945144274119,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.03662945144274119,
+          "projection": 0.010769650740740332
+        },
+        "below": {
+          "tail_test": 0.9764286721889224,
+          "projection": 0.8419718687035672
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.03662945144274119,
+          "projection": 0.010769650740740332
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.95",
+      "two_cell_labels": [
+        559,
+        479
+      ],
+      "total_labels": 7625,
+      "maximum_null_tail_upper": 0.04363554671861971,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.04363554671861971,
+          "projection": 0.015091215482225312
+        },
+        "below": {
+          "tail_test": 0.9999074984374063,
+          "projection": 0.994787827581953
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.04363554671861971,
+          "projection": 0.015091215482225312
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "0.99",
+      "two_cell_labels": [
+        583,
+        499
+      ],
+      "total_labels": 7669,
+      "maximum_null_tail_upper": 0.041705116854117874,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.041705116854117874,
+          "projection": 0.0005754158304537254
+        },
+        "below": {
+          "tail_test": 1.0,
+          "projection": 0.9989438557212525
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.041705116854117874,
+          "projection": 0.0005754158304537254
+        }
+      }
+    },
+    {
+      "fraction_of_two_cells": "1.00",
+      "two_cell_labels": [
+        589,
+        504
+      ],
+      "total_labels": 7680,
+      "maximum_null_tail_upper": 0.0,
+      "stop_probabilities": {
+        "above": {
+          "tail_test": 0.0,
+          "projection": 0.0
+        },
+        "below": {
+          "tail_test": 1.0,
+          "projection": 1.0
+        },
+        "lower_null_boundary": {
+          "tail_test": 0.0,
+          "projection": 0.0
+        }
+      }
+    }
+  ]
+}

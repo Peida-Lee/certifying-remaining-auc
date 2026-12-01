@@ -1,0 +1,730 @@
+{
+  "enumeration": {
+    "tables": 200,
+    "feasible_completions": 4980,
+    "strict_improvements": 37,
+    "largest_upper_minus_sharp_gap": 0.19809744698660725
+  },
+  "frozen_path_results": [
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.9322326530612246,
+      "combined_median": 0.9322326530612246
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9234857142857144,
+      "combined_median": 0.9234857142857144
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9051836734693879,
+      "combined_median": 0.9051836734693879
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.9179846938775511,
+      "combined_median": 0.9179846938775511
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.8694387755102042,
+      "combined_median": 0.8694387755102042
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.8935316326530613,
+      "combined_median": 0.8935316326530613
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.8319566326530613,
+      "combined_median": 0.8319566326530613
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.765995918367347,
+      "combined_median": 0.765995918367347
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.7399357142857144,
+      "combined_median": 0.7399357142857144
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.7964158163265307,
+      "combined_median": 0.7964158163265307
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.6058602040816328,
+      "combined_median": 0.6058602040816328
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.666315306122449,
+      "combined_median": 0.666315306122449
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 52,
+      "previous_median": 0.6658219387755103,
+      "combined_median": 0.6613405415437661
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.49212142857142865,
+      "combined_median": 0.49212142857142865
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.4703602040816327,
+      "combined_median": 0.4703602040816327
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 64,
+      "previous_median": 0.5926683673469388,
+      "combined_median": 0.5352011002598978
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.3161061224489796,
+      "combined_median": 0.3161061224489796
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.33392857142857146,
+      "combined_median": 0.33392857142857146
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 64,
+      "previous_median": 0.4703571428571429,
+      "combined_median": 0.38965450042413213
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.37434795918367353,
+      "combined_median": 0.3484181767054967
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.38227959183673477,
+      "combined_median": 0.352461658135239
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 64,
+      "previous_median": 0.2722367346938776,
+      "combined_median": 0.21441054887576982
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.2220918367346939,
+      "combined_median": 0.14477127604581874
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.21978775510204085,
+      "combined_median": 0.1501886466357173
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 64,
+      "previous_median": 0.31707755102040824,
+      "combined_median": 0.2869567261598549
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.3108428571428572,
+      "combined_median": 0.2728793059212821
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.3196836734693878,
+      "combined_median": 0.27695896539493486
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 64,
+      "previous_median": 0.12871326530612248,
+      "combined_median": 0.11145387910336865
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.11577755102040818,
+      "combined_median": 0.08762428109305247
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.17861428571428575,
+      "combined_median": 0.09568527450561524
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.24116122448979593,
+      "combined_median": 0.24116122448979593
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.24116122448979593,
+      "combined_median": 0.24116122448979593
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.24116122448979593,
+      "combined_median": 0.24116122448979593
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.07084489795918368,
+      "combined_median": 0.07084489795918368
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.07084489795918368,
+      "combined_median": 0.07084489795918368
+    },
+    {
+      "panel": "registered",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.07084489795918368,
+      "combined_median": 0.07084489795918368
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.9372875,
+      "combined_median": 0.9372875
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9806000000000001,
+      "combined_median": 0.9806000000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 10,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.7781250000000001,
+      "combined_median": 0.7781250000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.92825,
+      "combined_median": 0.92825
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9824500000000002,
+      "combined_median": 0.9824500000000002
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 10,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.7106250000000001,
+      "combined_median": 0.7106250000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.8279125,
+      "combined_median": 0.8279125
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9680500000000001,
+      "combined_median": 0.9680500000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 25,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.46977500000000005,
+      "combined_median": 0.46977500000000005
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.8010000000000002,
+      "combined_median": 0.8010000000000002
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9196750000000001,
+      "combined_median": 0.9196750000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 25,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.37840000000000007,
+      "combined_median": 0.37840000000000007
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.667775,
+      "combined_median": 0.667775
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.9252750000000001,
+      "combined_median": 0.9252750000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 50,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.39730000000000004,
+      "combined_median": 0.39730000000000004
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.6101000000000001,
+      "combined_median": 0.6101000000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.5813500000000001,
+      "combined_median": 0.5813500000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 50,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.26510000000000006,
+      "combined_median": 0.26510000000000006
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.49913750000000007,
+      "combined_median": 0.49913750000000007
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.6319500000000001,
+      "combined_median": 0.6319500000000001
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 75,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.36510000000000004,
+      "combined_median": 0.36510000000000004
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.42495000000000005,
+      "combined_median": 0.42495000000000005
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.35850000000000004,
+      "combined_median": 0.35850000000000004
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 75,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.2523000000000001,
+      "combined_median": 0.2455441200256348
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 63,
+      "previous_median": 0.4038125,
+      "combined_median": 0.3747298118591309
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.40747500000000003,
+      "combined_median": 0.3777445068359376
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 90,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.35545000000000004,
+      "combined_median": 0.3163404384613038
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 63,
+      "previous_median": 0.3173750000000001,
+      "combined_median": 0.24896630992889407
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.26100000000000007,
+      "combined_median": 0.23063110504150394
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 90,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 1,
+      "previous_median": 0.25105000000000005,
+      "combined_median": 0.1869489826202393
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.27220000000000005,
+      "combined_median": 0.27220000000000005
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.27220000000000005,
+      "combined_median": 0.27220000000000005
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_uncertainty",
+      "percent_verified": 100,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.27220000000000005,
+      "combined_median": 0.27220000000000005
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "random",
+      "paths": 64,
+      "improved": 0,
+      "previous_median": 0.16075000000000003,
+      "combined_median": 0.16075000000000003
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "low_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.16075000000000003,
+      "combined_median": 0.16075000000000003
+    },
+    {
+      "panel": "disjoint",
+      "method": "sparse_relative_direction_pair_odds",
+      "percent_verified": 100,
+      "strategy": "high_score_first",
+      "paths": 1,
+      "improved": 0,
+      "previous_median": 0.16075000000000003,
+      "combined_median": 0.16075000000000003
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "panels": ["first_auscultatory", "mean_oscillometric"],
+  "model_training_labels": 1000,
+  "pilot_labels": [192, 384],
+  "total_fractions": ["0.50", "0.70", "0.85", "0.95", "1.00"],
+  "pilot_draws": 8,
+  "verification_paths_per_pilot": 64,
+  "training_seed": 2611261957,
+  "pilot_seed": 2611261958,
+  "verification_seed": 2611261959,
+  "design": "Retain the original 2,315-person audit frame. Within each protocol, draw 1,000 model-training records from the original development roster. The unused development records form a disjoint source for hypothetical purchased pilots. Count audit and purchased labels under a common total budget. Compare proportional and capacity-capped equal allocations, proxy targeting, and targeting on the shared training labels alone, purchased labels alone, and both sets together. These choices change allocation only. Record paired stop differences for the eight blocks at every budget."
+}

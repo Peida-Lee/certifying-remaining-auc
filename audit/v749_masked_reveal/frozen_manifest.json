@@ -1,0 +1,121 @@
+{
+  "upstream_artifact": "ICML V749, Census comparison and calibration relative-sign method",
+  "v749_code_paths": [
+    "code/run_budgeted_auc_astra_followup_v712.py",
+    "code/run_calibration_relative_direction_v714.py"
+  ],
+  "panels": {
+    "registered": {
+      "cases": 700,
+      "controls": 700,
+      "fits": 128,
+      "row_role_sha256": "7cb2e678ab5c5b49d8c4ec2145f55a66b3574ba4907b64a70bf1868f21f7de39",
+      "support_columns_for_first_fit": {
+        "sparse_uncertainty": [
+          0,
+          4,
+          7,
+          26,
+          29,
+          35,
+          47,
+          50,
+          58,
+          60,
+          85,
+          99,
+          100,
+          108,
+          110,
+          114
+        ],
+        "sparse_relative_direction_pair_odds": [
+          2,
+          5,
+          21,
+          35,
+          51,
+          58,
+          63,
+          69,
+          70,
+          83,
+          86,
+          104,
+          108,
+          111,
+          113,
+          119
+        ]
+      },
+      "state_counts_for_first_fit": {
+        "sparse_uncertainty": 297,
+        "sparse_relative_direction_pair_odds": 221
+      },
+      "maximum_rounding_shift_for_headroom": {
+        "sparse_uncertainty": 5.551115123125783e-17,
+        "sparse_relative_direction_pair_odds": 1.7763568394002505e-15
+      }
+    },
+    "disjoint": {
+      "cases": 50,
+      "controls": 400,
+      "fits": 128,
+      "row_role_sha256": "45d036e833e10a7bbfa16d4cc993d6010de18aec6d3a64a3216b7a1397d17fe4",
+      "support_columns_for_first_fit": {
+        "sparse_uncertainty": [
+          0,
+          4,
+          7,
+          26,
+          29,
+          35,
+          47,
+          50,
+          58,
+          60,
+          85,
+          99,
+          100,
+          108,
+          110,
+          114
+        ],
+        "sparse_relative_direction_pair_odds": [
+          2,
+          5,
+          21,
+          35,
+          51,
+          58,
+          63,
+          69,
+          70,
+          83,
+          86,
+          104,
+          108,
+          111,
+          113,
+          119
+        ]
+      },
+      "state_counts_for_first_fit": {
+        "sparse_uncertainty": 178,
+        "sparse_relative_direction_pair_odds": 150
+      },
+      "maximum_rounding_shift_for_headroom": {
+        "sparse_uncertainty": 5.551115123125783e-17,
+        "sparse_relative_direction_pair_odds": 1.7763568394002505e-15
+      }
+    }
+  },
+  "disjoint_training_rows_available_controls_and_cases": [
+    105234,
+    50
+  ],
+  "excluded_prior_rows_before_coding_prefix": 22512,
+  "excluded_adult_release_prefix": 16384,
+  "assessed_source_member": "census-income.data",
+  "class_balance_known_from_frame_design": true
+}

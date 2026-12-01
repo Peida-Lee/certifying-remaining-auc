@@ -1,0 +1,12 @@
+{
+  "baseline": "first_oscillometric",
+  "added": "first_auscultatory",
+  "paths_per_seed": 512,
+  "seeds": [2611262046, 2611262119],
+  "allocations": ["proportional", "equal"],
+  "threshold": "0.01",
+  "alpha": "0.05",
+  "budget_shares": ["0.50", "0.70", "0.90", "0.95", "0.99", "1.00"],
+  "witness_budget_share": "0.90",
+  "design": "Use the refined observable state and proxy cells on the same fixed NHANES roster as the nested measurement experiment. The first seed reuses its random orderings for the proportional verification paths. The second seed repeats the comparison after selecting the protocols and the two allocation rules. Both methods use the same random orderings in every cell, the same inference and the same total number of audit labels. Capacity-capped equal allocation redistributes excess equally among available cells. The nominal error is shared across both policies, all planned looks and all nonempty cells."
+}

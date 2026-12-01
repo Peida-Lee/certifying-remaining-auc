@@ -1,0 +1,128 @@
+{
+  "registered": {
+    "n": 1400,
+    "positive": 700,
+    "complete_auc_by_method": {
+      "sparse_uncertainty": 0.6423027264030612,
+      "sparse_equal_ridge": 0.6384596779336734,
+      "sparse_relative_direction_pair_odds": 0.7632978316326531,
+      "sparse_pair_odds_calibration_magnitude": 0.7443049266581633
+    },
+    "complete_gains": {
+      "schur_auc": 0.6423027264030612,
+      "signed_graph_auc": 0.7632978316326531,
+      "schur_minus_equal_ridge": 0.003843048469387755,
+      "signed_graph_minus_marginal": 0.018992904974489796
+    },
+    "finite_oracles_first_fit": {
+      "sparse_uncertainty": {
+        "distinct_states": 297,
+        "singletons": 144,
+        "oracle_auc": 0.8989285714285714,
+        "frozen_auc": 0.6577673469387755,
+        "headroom": 0.2411612244897959,
+        "headroom_fraction": "118169/490000"
+      },
+      "sparse_relative_direction_pair_odds": {
+        "distinct_states": 221,
+        "singletons": 101,
+        "oracle_auc": 0.8664775510204081,
+        "frozen_auc": 0.7956326530612244,
+        "headroom": 0.07084489795918367,
+        "headroom_fraction": "17357/245000"
+      }
+    },
+    "all_looks_all_fixed_targets_covered": 1024,
+    "random_trajectories": 1024,
+    "deterministic_headroom_trajectories": 64,
+    "random_and_structured_completion_paths_all_cover": true,
+    "registered_auc_cells_reproduced_by_direct_pairs": 512,
+    "completion_test": {
+      "completions_checked": 924,
+      "fixed_interval_maximum_error": 0.0,
+      "enumerated_headroom_ranges": [
+        [
+          0.23788571428571428,
+          0.24437755102040817
+        ],
+        [
+          0.07073061224489796,
+          0.0751265306122449
+        ]
+      ],
+      "pairwise_headroom_bounds": [
+        [
+          0.23531224489795916,
+          0.24702244897959186
+        ],
+        [
+          0.06924897959183672,
+          0.0766387755102041
+        ]
+      ]
+    }
+  },
+  "disjoint": {
+    "n": 450,
+    "positive": 50,
+    "complete_auc_by_method": {
+      "sparse_uncertainty": 0.6320033203125,
+      "sparse_equal_ridge": 0.6296302734375,
+      "sparse_relative_direction_pair_odds": 0.71824765625,
+      "sparse_pair_odds_calibration_magnitude": 0.7150603515625
+    },
+    "complete_gains": {
+      "schur_auc": 0.6320033203125,
+      "signed_graph_auc": 0.71824765625,
+      "schur_minus_equal_ridge": 0.002373046875,
+      "signed_graph_minus_marginal": 0.0031873046875
+    },
+    "finite_oracles_first_fit": {
+      "sparse_uncertainty": {
+        "distinct_states": 178,
+        "singletons": 122,
+        "oracle_auc": 0.92145,
+        "frozen_auc": 0.64925,
+        "headroom": 0.2722,
+        "headroom_fraction": "1361/5000"
+      },
+      "sparse_relative_direction_pair_odds": {
+        "distinct_states": 150,
+        "singletons": 89,
+        "oracle_auc": 0.9058,
+        "frozen_auc": 0.74505,
+        "headroom": 0.16075,
+        "headroom_fraction": "643/4000"
+      }
+    },
+    "all_looks_all_fixed_targets_covered": 1024,
+    "random_trajectories": 1024,
+    "deterministic_headroom_trajectories": 64,
+    "random_and_structured_completion_paths_all_cover": true,
+    "registered_auc_cells_reproduced_by_direct_pairs": 0,
+    "completion_test": {
+      "completions_checked": 924,
+      "fixed_interval_maximum_error": 0.0,
+      "enumerated_headroom_ranges": [
+        [
+          0.24995,
+          0.30495
+        ],
+        [
+          0.14585,
+          0.1985
+        ]
+      ],
+      "pairwise_headroom_bounds": [
+        [
+          0.22654999999999997,
+          0.33080000000000004
+        ],
+        [
+          0.13244999999999998,
+          0.21380000000000002
+        ]
+      ]
+    }
+  }
+}

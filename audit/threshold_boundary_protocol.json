@@ -1,0 +1,16 @@
+{
+  "design": "Two outcome tables for the fixed synthetic 7680-person registry in the original verification study. Freeze the scorer, observed cells, development data and allocation algorithm.",
+  "perturbation": "In the recorded proxy-negative stratum exchange one label from each of eight pairs of cases in state 4 and controls in state 3. States are numbered by the original experiment's one-based order.",
+  "exchange": {"pairs": 8, "source_state": 4, "recipient_state": 3, "proxy_value": 0},
+  "preserved": "Every observed cell count, total prevalence, reference class totals within the proxy strata, and hence proxy sensitivity and specificity.",
+  "minimum_useful_gain": 0.01,
+  "confidence_error": 0.05,
+  "evaluation_repetitions": 512,
+  "evaluation_seed": 2611260701,
+  "budget_fractions": [0.45, 0.70, 0.85, 0.95, 0.99],
+  "allocations": ["proportional", "broad_equal", "proxy_targeted_equal", "targeted_equal", "contrast"],
+  "allocation_comparator": "With the same 35 percent proportional base and capacities, distribute the remainder equally across all cells, equally across states in proxy-rate reversals or ties without a reference-label pilot, equally across pilot targets, or by weighted rank contrast over pilot targets.",
+  "primary_endpoint": "Fraction of trials in which the hybrid upper limit is at most 0.01, with coverage and false stops across the same trials.",
+  "inference": "Coverage and stop probabilities refer to each fixed budget and allocation.",
+  "pairing": "One fixed random ordering within each observed cell for all budgets, all allocation rules, and both outcome tables. Only the stipulated labels differ between the two tables."
+}

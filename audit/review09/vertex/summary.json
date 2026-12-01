@@ -1,0 +1,90 @@
+{
+  "nhanes_vertex_equivalence": [
+    {
+      "panel": "first_auscultatory",
+      "joint_regions_checked": 2048,
+      "case_total_cut_regions": 0,
+      "maximum_absolute_difference": 0.0,
+      "vertex_median_microseconds": 73.6,
+      "profile_median_microseconds": 138.4
+    },
+    {
+      "panel": "mean_oscillometric",
+      "joint_regions_checked": 2048,
+      "case_total_cut_regions": 0,
+      "maximum_absolute_difference": 0.0,
+      "vertex_median_microseconds": 75.2,
+      "profile_median_microseconds": 144.1
+    }
+  ],
+  "stratum_totals_comparisons": {
+    "2_state_exact_examples": {
+      "sign_fixed_by_proxy_totals": {
+        "case_total": 500,
+        "cell_counts": [
+          [
+            450,
+            50
+          ],
+          [
+            50,
+            450
+          ]
+        ],
+        "cases_given_proxy": [
+          10,
+          490
+        ],
+        "upper_with_overall_total": 1.0,
+        "range_with_stratum_totals": [
+          0.0,
+          2e-12
+        ]
+      },
+      "stopping_not_identified": {
+        "case_total": 500,
+        "cell_counts": [
+          [
+            250,
+            250
+          ],
+          [
+            250,
+            250
+          ]
+        ],
+        "cases_given_proxy": [
+          50,
+          450
+        ],
+        "upper_with_overall_total": 1.0,
+        "range_with_stratum_totals": [
+          0.0,
+          0.20000000000200005
+        ]
+      }
+    },
+    "partially_verified_simulation": {
+      "nominal_replicates": 64,
+      "feasible_replicates_with_known_margins": 64,
+      "verification_budget": 5376,
+      "upper_median_no_totals": 0.018787775992914587,
+      "upper_median_overall_total": 0.018750000002000004,
+      "upper_median_stratum_totals": 0.018750000002000004,
+      "stratum_totals_improve_beyond_known_overall_total": 1
+    }
+  },
+  "integer_enumeration": {
+    "cell_boxes": 100,
+    "with_stratum_totals": 100,
+    "maximum_absolute_errors": {
+      "profile_box": 2.0000667788622195e-12,
+      "vertex_box": 2.0000667788622195e-12,
+      "profile_stratified": 2.0000667788622195e-12,
+      "profile_with_case_cut": 2.0000667788622195e-12,
+      "vertex_with_case_cut": 2.0000667788622195e-12
+    },
+    "fixed_total_lower_cases_checked": 200,
+    "with_total_case_intervals": 200
+  }
+}

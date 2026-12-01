@@ -1,0 +1,25 @@
+{
+  "registered_comparator_frame": "V749 Census evaluation role: 700 controls and 700 cases. Complete-data point estimates have previously been published in the project manuscript.",
+  "disjoint_frame": "50 cases and 400 controls from adult Census training-release records outside the earlier fitting, calibration, development, evaluation and coding-prefix roles. Hash ranking is fixed before scoring.",
+  "disjoint_salt": "ISSP-AUC-headroom-masked-reveal-20261125:",
+  "frozen_fit": "All 128 V749 allocation fits for average AUC and fixed contrasts. The first allocation for each of the two V749 methods defines the deployed input for its separate unrestricted finite-pattern oracle calculation.",
+  "ranks_of_interest": [
+    ["schur_auc", "sparse_uncertainty", null],
+    ["signed_graph_auc", "sparse_relative_direction_pair_odds", null],
+    ["schur_minus_equal_ridge", "sparse_uncertainty", "sparse_equal_ridge"],
+    ["signed_graph_minus_marginal", "sparse_relative_direction_pair_odds", "sparse_pair_odds_calibration_magnitude"]
+  ],
+  "oracle_methods": ["sparse_uncertainty", "sparse_relative_direction_pair_odds"],
+  "reveal_percentages": [10, 25, 50, 75, 90, 100],
+  "random_trajectories": 1024,
+  "unrestricted_oracle_trajectories": 64,
+  "structured_trajectories": ["low_score_first", "high_score_first"],
+  "mask_seed": 2611251701,
+  "row_shuffle_seed": 2611251702,
+  "completion_test_seed": 2611251703,
+  "small_completion_test": "Independently enumerate the 924 balanced completions of twelve masked labels, with six positives and six negatives in the withheld set.",
+  "data_available_to_certificate": "Frozen ranks and input patterns, group totals for the full audit frame and identity, and only labels verified through the current reveal level. The data custodian supplies the total number of positives, fixed by the case-control frame design.",
+  "confidence_alpha_trajectory": 0.05,
+  "confidence_scope": "Joint over the five noncensus looks and four fixed-rank targets under a uniform random reveal order. Current or former labels remain withheld from the other levels. The completion intervals hold conditional on any mask.",
+  "gain_tolerance": 0.01
+}

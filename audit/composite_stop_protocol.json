@@ -1,0 +1,33 @@
+{
+  "target": "Finite-registry decision that every scoring rule on the frozen states can improve AUC by at most the declared tolerance.",
+  "tolerance": "0.01",
+  "alpha": "0.05",
+  "minimum_stopping_power": "0.8",
+  "budget_unit": "Reference labels in one fixed audit. No pilot labels are used.",
+  "allocation": "The same capacity-proportional fixed allocations are supplied to every method.",
+  "alternative": "All admissible reference tables whose exact headroom is at or below the tolerance.",
+  "additional_power_slice": "Among these tables, those attaining the largest headroom no greater than the tolerance.",
+  "designs": [
+    {
+      "name": "two_unequal_states",
+      "population": [11, 12],
+      "frozen_score": [0, 1],
+      "known_case_total": null,
+      "labels": [9, 14, 18, 21, 23]
+    },
+    {
+      "name": "three_diffuse_states",
+      "population": [7, 8, 9],
+      "frozen_score": [0, 1, 2],
+      "known_case_total": null,
+      "labels": [10, 14, 18, 22, 24]
+    },
+    {
+      "name": "rare_state_known_total",
+      "population": [3, 9, 14],
+      "frozen_score": [0, 1, 2],
+      "known_case_total": 5,
+      "labels": [10, 16, 20, 24, 26]
+    }
+  ]
+}

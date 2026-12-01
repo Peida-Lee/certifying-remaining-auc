@@ -1,0 +1,7561 @@
+{
+  "truth": {
+    "above_threshold": {
+      "population_size": 7680,
+      "true_positive": 3840,
+      "development_size": 2560,
+      "frozen_auc": 0.8036458333333334,
+      "bayes_auc": 0.813671875,
+      "headroom": 0.010026041666666652,
+      "ordinary_cells": [
+        [
+          725,
+          235
+        ],
+        [
+          673,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          677
+        ]
+      ],
+      "frozen_scores": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "latent_cell_counts": [
+        [
+          19,
+          58
+        ],
+        [
+          43,
+          130
+        ],
+        [
+          82,
+          244
+        ],
+        [
+          120,
+          360
+        ],
+        [
+          120,
+          360
+        ],
+        [
+          158,
+          476
+        ],
+        [
+          197,
+          590
+        ],
+        [
+          221,
+          662
+        ]
+      ]
+    },
+    "below_threshold": {
+      "population_size": 7680,
+      "true_positive": 3840,
+      "development_size": 2560,
+      "frozen_auc": 0.8041666666666667,
+      "bayes_auc": 0.8131510416666667,
+      "headroom": 0.008984375000000044,
+      "ordinary_cells": [
+        [
+          725,
+          235
+        ],
+        [
+          673,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          677
+        ]
+      ],
+      "frozen_scores": [
+        0,
+        1,
+        3,
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "latent_cell_counts": [
+        [
+          19,
+          58
+        ],
+        [
+          43,
+          130
+        ],
+        [
+          90,
+          244
+        ],
+        [
+          112,
+          360
+        ],
+        [
+          120,
+          360
+        ],
+        [
+          158,
+          476
+        ],
+        [
+          197,
+          590
+        ],
+        [
+          221,
+          662
+        ]
+      ]
+    }
+  },
+  "protocol": {
+    "design": "Two outcome tables for the fixed synthetic 7680-person registry in the original verification study. Freeze the scorer, observed cells, development data and allocation algorithm.",
+    "perturbation": "In the recorded proxy-negative stratum exchange one label from each of eight pairs of cases in state 4 and controls in state 3. States are numbered by the original experiment's one-based order.",
+    "exchange": {
+      "pairs": 8,
+      "source_state": 4,
+      "recipient_state": 3,
+      "proxy_value": 0
+    },
+    "preserved": "Every observed cell count, total prevalence, reference class totals within the proxy strata, and hence proxy sensitivity and specificity.",
+    "minimum_useful_gain": 0.01,
+    "confidence_error": 0.05,
+    "evaluation_repetitions": 512,
+    "evaluation_seed": 2611260701,
+    "budget_fractions": [
+      0.45,
+      0.7,
+      0.85,
+      0.95,
+      0.99
+    ],
+    "allocations": [
+      "proportional",
+      "broad_equal",
+      "proxy_targeted_equal",
+      "targeted_equal",
+      "contrast"
+    ],
+    "allocation_comparator": "With the same 35 percent proportional base and capacities, distribute the remainder equally across all cells, equally across states in proxy-rate reversals or ties without a reference-label pilot, equally across pilot targets, or by weighted rank contrast over pilot targets.",
+    "primary_endpoint": "Fraction of trials in which the hybrid upper limit is at most 0.01, with coverage and false stops across the same trials.",
+    "inference": "Coverage and stop probabilities refer to each fixed budget and allocation.",
+    "pairing": "One fixed random ordering within each observed cell for all budgets, all allocation rules, and both outcome tables. Only the stipulated labels differ between the two tables."
+  },
+  "results": [
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.02565949917417724,
+      "mean": 0.025771308767099106,
+      "q90": 0.02878897203261461,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.10549977712482697,
+      "mean": 0.10570734719451079,
+      "q90": 0.10904614593551736,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.020186844495371743,
+      "mean": 0.02026136940614868,
+      "q90": 0.02329041372357739,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.02527334980225166,
+      "mean": 0.025399587922037874,
+      "q90": 0.02829163808046417,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.09706705155782801,
+      "mean": 0.09710287429960901,
+      "q90": 0.10053897502045245,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.02020642521261955,
+      "mean": 0.020223774377200174,
+      "q90": 0.023233076242140993,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.025944759536321138,
+      "mean": 0.02621020327541153,
+      "q90": 0.029857454475380976,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.17472741065719932,
+      "mean": 0.17476165594239845,
+      "q90": 0.1817475636452236,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.015176745991170129,
+      "mean": 0.015310966281749914,
+      "q90": 0.017316631771910018,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.025944759536321138,
+      "mean": 0.02621020327541153,
+      "q90": 0.029857454475380976,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.17472741065719932,
+      "mean": 0.17476165594239845,
+      "q90": 0.1817475636452236,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.015176745991170129,
+      "mean": 0.015310966281749914,
+      "q90": 0.017316631771910018,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.025579676495087893,
+      "mean": 0.025867448709944677,
+      "q90": 0.029250769264429776,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.1744969178187135,
+      "mean": 0.17456654321761,
+      "q90": 0.1817329841325186,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.015170917989856654,
+      "mean": 0.015286461131859386,
+      "q90": 0.017236931091836445,
+      "median_orders": 18.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.0191696812621797,
+      "mean": 0.019112802410256282,
+      "q90": 0.02081786603533591,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06582180289220647,
+      "mean": 0.06591046038582929,
+      "q90": 0.06744424502600686,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.015397037342789577,
+      "mean": 0.015353838600768544,
+      "q90": 0.017074310939983,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01882951716205266,
+      "mean": 0.018780320788272818,
+      "q90": 0.020338592457882734,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.04987141482517256,
+      "mean": 0.04990635311056702,
+      "q90": 0.05156148075656594,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01536644278861079,
+      "mean": 0.01531662234138836,
+      "q90": 0.016896336427784382,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010050907877583849,
+      "mean": 0.010052405415551125,
+      "q90": 0.010056116724783392,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06826448409663717,
+      "mean": 0.06817199573407987,
+      "q90": 0.06996215607299013,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010054417906698485,
+      "mean": 0.010060123559144991,
+      "q90": 0.010060274547327854,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010050907877583849,
+      "mean": 0.010052405415551125,
+      "q90": 0.010056116724783392,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06826448409663717,
+      "mean": 0.06817199573407987,
+      "q90": 0.06996215607299013,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010054417906698485,
+      "mean": 0.010060123559144991,
+      "q90": 0.010060274547327854,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010050907877583849,
+      "mean": 0.010052405415551125,
+      "q90": 0.010056116724783392,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06826448409663717,
+      "mean": 0.06817199573407987,
+      "q90": 0.06996215607299013,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010054417906698485,
+      "mean": 0.010060123559144991,
+      "q90": 0.010060274547327854,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.015832377692728355,
+      "mean": 0.015802286102436506,
+      "q90": 0.016942439265125744,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.04514990180500521,
+      "mean": 0.045203524154794825,
+      "q90": 0.04612714659797935,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013161192123014026,
+      "mean": 0.013129192556321792,
+      "q90": 0.014305212461201519,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.014131591425211294,
+      "mean": 0.014139673057405435,
+      "q90": 0.014979627811151716,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.0315086478213568,
+      "mean": 0.031521186826656764,
+      "q90": 0.032444846002735415,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.012557722552247946,
+      "mean": 0.012554154754114397,
+      "q90": 0.013430808237830615,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010029970509110536,
+      "mean": 0.010030108654541063,
+      "q90": 0.010031061349138509,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.03189225253958862,
+      "mean": 0.03184895019182224,
+      "q90": 0.03271803152528893,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010030395138778118,
+      "mean": 0.01003059789679639,
+      "q90": 0.010031552164849876,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010029970509110536,
+      "mean": 0.010030108654541063,
+      "q90": 0.010031061349138509,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.03189225253958862,
+      "mean": 0.03184895019182224,
+      "q90": 0.03271803152528893,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010030395138778118,
+      "mean": 0.01003059789679639,
+      "q90": 0.010031552164849876,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010029970509110536,
+      "mean": 0.010030108654541063,
+      "q90": 0.010031061349138509,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.03189225253958862,
+      "mean": 0.03184895019182224,
+      "q90": 0.03271803152528893,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010030395138778118,
+      "mean": 0.01003059789679639,
+      "q90": 0.010031552164849876,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013023603112036425,
+      "mean": 0.013036799400052392,
+      "q90": 0.01360997294852512,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.02802732394118092,
+      "mean": 0.02806990532299851,
+      "q90": 0.028580757854867467,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011650907442472963,
+      "mean": 0.011632796510072374,
+      "q90": 0.012200775280062493,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010286966907305583,
+      "mean": 0.010301072595399136,
+      "q90": 0.0104823281639791,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.018876595270307207,
+      "mean": 0.01886173335095066,
+      "q90": 0.019228482498580435,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010287005278973279,
+      "mean": 0.010301110598421542,
+      "q90": 0.01048236868635761,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026537365399112,
+      "mean": 0.010026556322789322,
+      "q90": 0.010026695128276067,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.018945485660232565,
+      "mean": 0.018948401928261444,
+      "q90": 0.0191740324323493,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01002661352616815,
+      "mean": 0.010026628376007346,
+      "q90": 0.01002678217198855,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026537365399112,
+      "mean": 0.010026556322789322,
+      "q90": 0.010026695128276067,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.018945485660232565,
+      "mean": 0.018948401928261444,
+      "q90": 0.0191740324323493,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01002661352616815,
+      "mean": 0.010026628376007346,
+      "q90": 0.01002678217198855,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026537365399112,
+      "mean": 0.010026556322789322,
+      "q90": 0.010026695128276067,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.018945485660232565,
+      "mean": 0.018948401928261444,
+      "q90": 0.0191740324323493,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01002661352616815,
+      "mean": 0.010026628376007346,
+      "q90": 0.01002678217198855,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011002965322856075,
+      "mean": 0.011021058035688848,
+      "q90": 0.011263390537550893,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.016015629346517613,
+      "mean": 0.016017924120158705,
+      "q90": 0.016210964986410715,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010697371075725257,
+      "mean": 0.010716271851070108,
+      "q90": 0.010960540515901295,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026101539145411,
+      "q90": 0.010026123941412212,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01288964475393083,
+      "mean": 0.01284960669720401,
+      "q90": 0.012889974912235747,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026107072991283,
+      "q90": 0.010026139580185988,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026101539145411,
+      "q90": 0.010026123941412212,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01288964475393083,
+      "mean": 0.01284960669720401,
+      "q90": 0.012889974912235747,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026107072991283,
+      "q90": 0.010026139580185988,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026101539145411,
+      "q90": 0.010026123941412212,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01288964475393083,
+      "mean": 0.01284960669720401,
+      "q90": 0.012889974912235747,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026107072991283,
+      "q90": 0.010026139580185988,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026101539145411,
+      "q90": 0.010026123941412212,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01288964475393083,
+      "mean": 0.01284960669720401,
+      "q90": 0.012889974912235747,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "above_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.010026096743660978,
+      "mean": 0.010026107072991283,
+      "q90": 0.010026139580185988,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.024115099030386267,
+      "mean": 0.024197816267916113,
+      "q90": 0.027275546576008166,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.10429820606935582,
+      "mean": 0.10452236119845947,
+      "q90": 0.10745209786451797,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01855686675553094,
+      "mean": 0.018682466892950778,
+      "q90": 0.021882549973882746,
+      "median_orders": 4.0,
+      "allocation_cells": [
+        [
+          326,
+          106
+        ],
+        [
+          303,
+          129
+        ],
+        [
+          265,
+          167
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          227,
+          205
+        ],
+        [
+          189,
+          243
+        ],
+        [
+          151,
+          281
+        ],
+        [
+          127,
+          305
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.023687791538341642,
+      "mean": 0.023834034773368623,
+      "q90": 0.026701780923564455,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.09583463563355447,
+      "mean": 0.09593921135822889,
+      "q90": 0.09930863395303628,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01854336085330373,
+      "mean": 0.018650282644790937,
+      "q90": 0.021662601571306936,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          255,
+          178
+        ],
+        [
+          247,
+          186
+        ],
+        [
+          234,
+          199
+        ],
+        [
+          220,
+          212
+        ],
+        [
+          219,
+          212
+        ],
+        [
+          206,
+          225
+        ],
+        [
+          193,
+          238
+        ],
+        [
+          185,
+          247
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.024406288915149104,
+      "mean": 0.024620061795475386,
+      "q90": 0.028276192538247865,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.1736463832673663,
+      "mean": 0.173676967724257,
+      "q90": 0.18069137912308922,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013967284058779629,
+      "mean": 0.014106986995672217,
+      "q90": 0.01605881427155437,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.024406288915149104,
+      "mean": 0.024620061795475386,
+      "q90": 0.028276192538247865,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.1736463832673663,
+      "mean": 0.173676967724257,
+      "q90": 0.18069137912308922,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013967284058779629,
+      "mean": 0.014106986995672217,
+      "q90": 0.01605881427155437,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          482,
+          371
+        ],
+        [
+          468,
+          456
+        ],
+        [
+          467,
+          456
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.02411642791356744,
+      "mean": 0.024374680455929207,
+      "q90": 0.027634239680059434,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.17345613246067276,
+      "mean": 0.17353301460653603,
+      "q90": 0.180625398885225,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 3456,
+      "budget_fraction": 0.45,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013940690757646132,
+      "mean": 0.01408935797803051,
+      "q90": 0.015989109388752483,
+      "median_orders": 16.0,
+      "allocation_cells": [
+        [
+          114,
+          37
+        ],
+        [
+          106,
+          45
+        ],
+        [
+          506,
+          362
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          452,
+          420
+        ],
+        [
+          66,
+          85
+        ],
+        [
+          53,
+          98
+        ],
+        [
+          45,
+          107
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.017541419665961292,
+      "mean": 0.01754059985104986,
+      "q90": 0.019234349213147286,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.0646477764391148,
+      "mean": 0.06472213860881709,
+      "q90": 0.06607637262333939,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013801731459703287,
+      "mean": 0.013785233394285269,
+      "q90": 0.01549295952325758,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          508,
+          165
+        ],
+        [
+          471,
+          201
+        ],
+        [
+          412,
+          260
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          353,
+          319
+        ],
+        [
+          293,
+          379
+        ],
+        [
+          234,
+          437
+        ],
+        [
+          198,
+          474
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.01728133212701461,
+      "mean": 0.017209873428709582,
+      "q90": 0.018705002927487734,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.04873027626846625,
+      "mean": 0.04871418619432401,
+      "q90": 0.050299834143790176,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.013822050335694882,
+      "mean": 0.013749547953097949,
+      "q90": 0.01528071944923121,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          401,
+          235
+        ],
+        [
+          387,
+          287
+        ],
+        [
+          366,
+          313
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          345,
+          334
+        ],
+        [
+          325,
+          354
+        ],
+        [
+          304,
+          375
+        ],
+        [
+          283,
+          388
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009006657708692021,
+      "mean": 0.00900809224923576,
+      "q90": 0.009011325376961742,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06722262957368459,
+      "mean": 0.06713010772936635,
+      "q90": 0.06892024560719863,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009009803059457084,
+      "mean": 0.009015497929317884,
+      "q90": 0.009015051217943142,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009006657708692021,
+      "mean": 0.00900809224923576,
+      "q90": 0.009011325376961742,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06722262957368459,
+      "mean": 0.06713010772936635,
+      "q90": 0.06892024560719863,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009009803059457084,
+      "mean": 0.009015497929317884,
+      "q90": 0.009015051217943142,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009006657708692021,
+      "mean": 0.00900809224923576,
+      "q90": 0.009011325376961742,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.06722262957368459,
+      "mean": 0.06713010772936635,
+      "q90": 0.06892024560719863,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 5376,
+      "budget_fraction": 0.7,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009009803059457084,
+      "mean": 0.009015497929317884,
+      "q90": 0.009015051217943142,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          310,
+          190
+        ],
+        [
+          297,
+          202
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          235,
+          264
+        ],
+        [
+          214,
+          285
+        ],
+        [
+          201,
+          298
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.014271633986575155,
+      "mean": 0.014230574242629097,
+      "q90": 0.015314088916412243,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.044040553444194594,
+      "mean": 0.04402098823341879,
+      "q90": 0.044759283446242804,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 13,
+      "false_stop": 0,
+      "median": 0.011626656510653272,
+      "mean": 0.011578939893074444,
+      "q90": 0.012700523737663014,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          616,
+          200
+        ],
+        [
+          572,
+          244
+        ],
+        [
+          501,
+          315
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          428,
+          388
+        ],
+        [
+          356,
+          460
+        ],
+        [
+          285,
+          531
+        ],
+        [
+          241,
+          575
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.012633397186046377,
+      "mean": 0.012598959993522063,
+      "q90": 0.013473048101833132,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.030402540864624534,
+      "mean": 0.030388291128456823,
+      "q90": 0.031186489004572715,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 27,
+      "false_stop": 0,
+      "median": 0.011004899306142138,
+      "mean": 0.011021583792209516,
+      "q90": 0.01186084176499952,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          506,
+          235
+        ],
+        [
+          490,
+          287
+        ],
+        [
+          465,
+          371
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          439,
+          425
+        ],
+        [
+          413,
+          450
+        ],
+        [
+          335,
+          475
+        ],
+        [
+          283,
+          490
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898789565122892,
+      "mean": 0.008988019443887444,
+      "q90": 0.008988873157228013,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.030850550903387997,
+      "mean": 0.030807245536387372,
+      "q90": 0.03167632903762757,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008988276163528444,
+      "mean": 0.008988457855778583,
+      "q90": 0.008989312979099238,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898789565122892,
+      "mean": 0.008988019443887444,
+      "q90": 0.008988873157228013,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.030850550903387997,
+      "mean": 0.030807245536387372,
+      "q90": 0.03167632903762757,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008988276163528444,
+      "mean": 0.008988457855778583,
+      "q90": 0.008989312979099238,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898789565122892,
+      "mean": 0.008988019443887444,
+      "q90": 0.008988873157228013,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.030850550903387997,
+      "mean": 0.030807245536387372,
+      "q90": 0.03167632903762757,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 6528,
+      "budget_fraction": 0.85,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008988276163528444,
+      "mean": 0.008988457855778583,
+      "q90": 0.008989312979099238,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          453,
+          235
+        ],
+        [
+          437,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          361,
+          398
+        ],
+        [
+          335,
+          422
+        ],
+        [
+          283,
+          437
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011461273349261327,
+      "mean": 0.01149107231673294,
+      "q90": 0.012111511370887703,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.026953170698971924,
+      "mean": 0.02695934119059266,
+      "q90": 0.02734492758257176,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 199,
+      "false_stop": 0,
+      "median": 0.010075293608867091,
+      "mean": 0.010118832385133647,
+      "q90": 0.010623582611652272,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          689,
+          223
+        ],
+        [
+          639,
+          273
+        ],
+        [
+          560,
+          352
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          479,
+          433
+        ],
+        [
+          398,
+          514
+        ],
+        [
+          318,
+          594
+        ],
+        [
+          269,
+          643
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009245433712674354,
+      "mean": 0.009290141867910292,
+      "q90": 0.009440797233936786,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.017871996580916306,
+      "mean": 0.01787765087529576,
+      "q90": 0.01823297524411124,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00924549547653979,
+      "mean": 0.00929017631112604,
+      "q90": 0.009440797233936786,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          604,
+          235
+        ],
+        [
+          586,
+          287
+        ],
+        [
+          558,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          570
+        ],
+        [
+          283,
+          587
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984819197773232,
+      "mean": 0.008984836185564457,
+      "q90": 0.008984960569701932,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.017903818640352998,
+      "mean": 0.017906733677925737,
+      "q90": 0.01813236270684974,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984887445735095,
+      "mean": 0.008984900752733858,
+      "q90": 0.008985038569911818,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984819197773232,
+      "mean": 0.008984836185564457,
+      "q90": 0.008984960569701932,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.017903818640352998,
+      "mean": 0.017906733677925737,
+      "q90": 0.01813236270684974,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984887445735095,
+      "mean": 0.008984900752733858,
+      "q90": 0.008985038569911818,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984819197773232,
+      "mean": 0.008984836185564457,
+      "q90": 0.008984960569701932,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.017903818640352998,
+      "mean": 0.017906733677925737,
+      "q90": 0.01813236270684974,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 7296,
+      "budget_fraction": 0.95,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.008984887445735095,
+      "mean": 0.008984900752733858,
+      "q90": 0.008985038569911818,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          597,
+          235
+        ],
+        [
+          580,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          536
+        ],
+        [
+          335,
+          564
+        ],
+        [
+          283,
+          580
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 511,
+      "false_stop": 0,
+      "median": 0.009505466187606166,
+      "mean": 0.009520597450549239,
+      "q90": 0.009700868855056052,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.014973958335333454,
+      "mean": 0.014942941869565435,
+      "q90": 0.015104167692983717,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proportional",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.009417999113148272,
+      "mean": 0.009388666289740858,
+      "q90": 0.009549719627158105,
+      "median_orders": 2.0,
+      "allocation_cells": [
+        [
+          718,
+          233
+        ],
+        [
+          666,
+          284
+        ],
+        [
+          583,
+          367
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          499,
+          451
+        ],
+        [
+          415,
+          536
+        ],
+        [
+          332,
+          619
+        ],
+        [
+          280,
+          670
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984428652169264,
+      "q90": 0.008984448726927826,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011847976321194876,
+      "mean": 0.011807938438867623,
+      "q90": 0.011848306832715084,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "broad_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984433611070108,
+      "q90": 0.008984462740893937,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984428652169264,
+      "q90": 0.008984448726927826,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011847976321194876,
+      "mean": 0.011807938438867623,
+      "q90": 0.011848306832715084,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "proxy_targeted_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984433611070108,
+      "q90": 0.008984462740893937,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984428652169264,
+      "q90": 0.008984448726927826,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011847976321194876,
+      "mean": 0.011807938438867623,
+      "q90": 0.011848306832715084,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "targeted_equal",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984433611070108,
+      "q90": 0.008984462740893937,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "direct",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984428652169264,
+      "q90": 0.008984448726927826,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "split",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 0,
+      "false_stop": 0,
+      "median": 0.011847976321194876,
+      "mean": 0.011807938438867623,
+      "q90": 0.011848306832715084,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    },
+    {
+      "panel": "below_threshold",
+      "allocation": "contrast",
+      "projection": "hybrid",
+      "budget": 7603,
+      "budget_fraction": 0.99,
+      "repeats": 512,
+      "covered": 512,
+      "stop": 512,
+      "false_stop": 0,
+      "median": 0.00898442435491698,
+      "mean": 0.008984433611070108,
+      "q90": 0.008984462740893937,
+      "median_orders": 1.0,
+      "allocation_cells": [
+        [
+          678,
+          235
+        ],
+        [
+          659,
+          287
+        ],
+        [
+          589,
+          371
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          504,
+          456
+        ],
+        [
+          419,
+          541
+        ],
+        [
+          335,
+          625
+        ],
+        [
+          283,
+          661
+        ]
+      ]
+    }
+  ]
+}

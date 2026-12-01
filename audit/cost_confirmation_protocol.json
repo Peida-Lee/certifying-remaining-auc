@@ -1,0 +1,38 @@
+{
+  "alpha": 0.05,
+  "tolerance": "0.01",
+  "target_gaps": {"null": "0", "below": "0.0098", "above": "0.0102"},
+  "total_budget_fractions": [0.5, 0.7, 0.85, 0.95, 1.0],
+  "verification_paths_per_pilot": 64,
+  "independent_pilots": 4,
+  "pilot_per_state": 64,
+  "pilot_seed": 2611261621,
+  "verification_seed": 2611261622,
+  "proxy_sensitivity": 0.75,
+  "proxy_specificity": 0.80,
+  "methods": ["proportional_full_budget", "proxy_targeted_equal_full_budget", "proportional_shared_pilot", "broad_equal", "targeted_equal", "contrast"],
+  "budget_policy": "Every method spends the same total number of unique labels. The full-budget proportional and proxy-target rules spend all labels in the audit frame. Four methods spend 384 of them on an external pilot. The pilot is drawn independently from the null table and frozen for the paired worlds within each repetition block.",
+  "pairing": "For each mechanism and pilot, audit masks use the same within-cell random ordering across methods and both threshold sides, conditional on the mechanism's fixed table. Each method and total budget is a fixed-look audit.",
+  "panels": {
+    "adjacent_reversal": {
+      "state_size": [600, 600, 600, 600, 600, 600],
+      "base_cases": [48, 108, 270, 270, 420, 510],
+      "direction": [0, 0, 1, -1, 0, 0],
+      "proxy_stratum": 0,
+      "max_step": 45
+    },
+    "diffuse_near_ties": {
+      "state_size": [600, 600, 600, 600, 600, 600],
+      "base_cases": [60, 270, 270, 270, 270, 510],
+      "proxy_stratum": 0,
+      "label_shifts": [[0, 0, 0, 0, 0, 0], [0, 8, 2, -2, -8, 0], [0, 8, 3, -3, -8, 0]]
+    },
+    "rare_state_low_prevalence": {
+      "state_size": [760, 760, 760, 200, 760, 760],
+      "base_cases": [8, 19, 76, 20, 99, 166],
+      "direction": [0, 0, 1, -1, 0, 0],
+      "proxy_stratum": 1,
+      "max_step": 15
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "baseline": "first_oscillometric",
+  "added": "first_auscultatory",
+  "folds": 5,
+  "training_seed": 2611262240,
+  "shrinkage_grid": [0, 2, 4, 8, 16, 32, 64, 128],
+  "verification_seed": 2611262241,
+  "verification_paths": 512,
+  "verification_share": "0.90",
+  "threshold": "0.01",
+  "alpha": "0.05",
+  "training_rule": "Select the pseudo-count weight by the number of concordant within-fold case-control pairs, counting ties as one half. Break exact ties toward more shrinkage. Use only the original 1,543-person development roster. Refit once on that roster and keep the score fixed for all evaluation records.",
+  "evaluation_rule": "Compare the frozen refined score with the best coarse score on each feasible case table. Use equal verification quotas with capacity clipping at one fixed verification budget. Use one joint rectangular count region for all coarse ranks and both fixed refined scoring rules. The original R15 frame is a retrospective pilot. No participant in it qualifies as an independent external validation record for this experiment."
+}

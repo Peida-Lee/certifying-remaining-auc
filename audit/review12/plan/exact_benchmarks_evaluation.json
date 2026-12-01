@@ -1,0 +1,556 @@
+{
+  "finite_registry": {
+    "candidate_tables": 6559,
+    "observable_tables": 625,
+    "minimum_joint_region_coverage": 0.9500541441066223,
+    "results": [
+      {
+        "positives": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.2825286390274099,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.5078411490941713,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.48596328188719495,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          3,
+          5,
+          7
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.19550871461945102,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.5323167394039297,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.5796592660557535,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.8358787809445563,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.5205176168207373,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          4,
+          3,
+          8
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.03125,
+        "coverage": 1.0,
+        "mean_upper": 0.3176480448745987,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          4,
+          3,
+          8
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.03125,
+        "coverage": 1.0,
+        "mean_upper": 0.525901350512523,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          4,
+          3,
+          8
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.03125,
+        "coverage": 1.0,
+        "mean_upper": 0.48412234590806025,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          1,
+          4,
+          3,
+          8
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.03125,
+        "coverage": 1.0,
+        "mean_upper": 0.22292845391482213,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.625,
+        "coverage": 1.0,
+        "mean_upper": 0.8203108571733017,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.625,
+        "coverage": 1.0,
+        "mean_upper": 0.822516308623285,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.625,
+        "coverage": 1.0,
+        "mean_upper": 0.9999149659863946,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "positives": [
+          7,
+          5,
+          3,
+          1
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.625,
+        "coverage": 0.9987244897959184,
+        "mean_upper": 0.8202630255406486,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      }
+    ]
+  },
+  "known_lattice_multinomial": {
+    "known_class_denominator": 10,
+    "draws_per_class": 14,
+    "candidate_masses_per_class": 66,
+    "observable_counts_per_class": 120,
+    "minimum_joint_region_coverage": 0.9511729886090222,
+    "results": [
+      {
+        "case_masses": [
+          1,
+          3,
+          6
+        ],
+        "control_masses": [
+          6,
+          3,
+          1
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.0,
+        "coverage": 0.9999999999999999,
+        "mean_upper": 0.2712749825684674,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          1,
+          3,
+          6
+        ],
+        "control_masses": [
+          6,
+          3,
+          1
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.0,
+        "coverage": 0.9999999999999999,
+        "mean_upper": 0.48104622715067785,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          1,
+          3,
+          6
+        ],
+        "control_masses": [
+          6,
+          3,
+          1
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.0,
+        "coverage": 0.9999999999999999,
+        "mean_upper": 0.5214298942506459,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          1,
+          3,
+          6
+        ],
+        "control_masses": [
+          6,
+          3,
+          1
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.0,
+        "coverage": 0.9999999999999999,
+        "mean_upper": 0.22154832215692122,
+        "stop_probability": 3.0090616850877592e-05,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          3,
+          3,
+          4
+        ],
+        "control_masses": [
+          3,
+          3,
+          4
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.6085422287661919,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          3,
+          3,
+          4
+        ],
+        "control_masses": [
+          3,
+          3,
+          4
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.6620371316361527,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          3,
+          3,
+          4
+        ],
+        "control_masses": [
+          3,
+          3,
+          4
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.9739099513138343,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          3,
+          3,
+          4
+        ],
+        "control_masses": [
+          3,
+          3,
+          4
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.0,
+        "coverage": 1.0,
+        "mean_upper": 0.5781609347909511,
+        "stop_probability": 1.88736014288683e-11,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          4,
+          3,
+          3
+        ],
+        "control_masses": [
+          5,
+          2,
+          3
+        ],
+        "method": "rectangle_direct",
+        "true_gap": 0.03,
+        "coverage": 1.0,
+        "mean_upper": 0.5578435712448339,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          4,
+          3,
+          3
+        ],
+        "control_masses": [
+          5,
+          2,
+          3
+        ],
+        "method": "rectangle_split",
+        "true_gap": 0.03,
+        "coverage": 1.0,
+        "mean_upper": 0.6318419236419426,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          4,
+          3,
+          3
+        ],
+        "control_masses": [
+          5,
+          2,
+          3
+        ],
+        "method": "rectangle_pairwise",
+        "true_gap": 0.03,
+        "coverage": 1.0,
+        "mean_upper": 0.949543768729173,
+        "stop_probability": 0.0,
+        "false_stop_probability": 0.0
+      },
+      {
+        "case_masses": [
+          4,
+          3,
+          3
+        ],
+        "control_masses": [
+          5,
+          2,
+          3
+        ],
+        "method": "joint_direct",
+        "true_gap": 0.03,
+        "coverage": 0.9999999880681114,
+        "mean_upper": 0.5313679912229694,
+        "stop_probability": 2.2887254003906247e-10,
+        "false_stop_probability": 2.2887254003906247e-10
+      }
+    ]
+  },
+  "independent_binary_samples": [
+    {
+      "scenario": "separated",
+      "each_class": 100,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.4165031473898866,
+      "marginal_cp_stop_probability": 0.08808550682910019,
+      "rejection_cutoff_for_control_minus_case_count": -12
+    },
+    {
+      "scenario": "tied",
+      "each_class": 100,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.051819519218928536,
+      "marginal_cp_stop_probability": 0.002843351826356175,
+      "rejection_cutoff_for_control_minus_case_count": -12
+    },
+    {
+      "scenario": "below",
+      "each_class": 100,
+      "true_gap": 0.0040000000000000036,
+      "exact_difference_stop_probability": 0.04608686141079141,
+      "marginal_cp_stop_probability": 0.0023878836941140166,
+      "rejection_cutoff_for_control_minus_case_count": -12
+    },
+    {
+      "scenario": "above",
+      "each_class": 100,
+      "true_gap": 0.010199999999999987,
+      "exact_difference_stop_probability": 0.03821797632031157,
+      "marginal_cp_stop_probability": 0.0018111050627097358,
+      "rejection_cutoff_for_control_minus_case_count": -12
+    },
+    {
+      "scenario": "separated",
+      "each_class": 500,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.9648145916448227,
+      "marginal_cp_stop_probability": 0.7479271255375258,
+      "rejection_cutoff_for_control_minus_case_count": -22
+    },
+    {
+      "scenario": "tied",
+      "each_class": 500,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.08693465839946214,
+      "marginal_cp_stop_probability": 0.0062220731397919634,
+      "rejection_cutoff_for_control_minus_case_count": -22
+    },
+    {
+      "scenario": "below",
+      "each_class": 500,
+      "true_gap": 0.0040000000000000036,
+      "exact_difference_stop_probability": 0.06858917494975857,
+      "marginal_cp_stop_probability": 0.00432287081460255,
+      "rejection_cutoff_for_control_minus_case_count": -22
+    },
+    {
+      "scenario": "above",
+      "each_class": 500,
+      "true_gap": 0.010199999999999987,
+      "exact_difference_stop_probability": 0.04623799987904468,
+      "marginal_cp_stop_probability": 0.002387838265420602,
+      "rejection_cutoff_for_control_minus_case_count": -22
+    },
+    {
+      "scenario": "separated",
+      "each_class": 2000,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.9999999458177025,
+      "marginal_cp_stop_probability": 0.9999849089153616,
+      "rejection_cutoff_for_control_minus_case_count": -33
+    },
+    {
+      "scenario": "tied",
+      "each_class": 2000,
+      "true_gap": 0.0,
+      "exact_difference_stop_probability": 0.15203573521702998,
+      "marginal_cp_stop_probability": 0.01514310842413084,
+      "rejection_cutoff_for_control_minus_case_count": -33
+    },
+    {
+      "scenario": "below",
+      "each_class": 2000,
+      "true_gap": 0.0040000000000000036,
+      "exact_difference_stop_probability": 0.10014315649458272,
+      "marginal_cp_stop_probability": 0.0077751176649217555,
+      "rejection_cutoff_for_control_minus_case_count": -33
+    },
+    {
+      "scenario": "above",
+      "each_class": 2000,
+      "true_gap": 0.010199999999999987,
+      "exact_difference_stop_probability": 0.047173699019363996,
+      "marginal_cp_stop_probability": 0.00246598122112102,
+      "rejection_cutoff_for_control_minus_case_count": -33
+    }
+  ]
+}

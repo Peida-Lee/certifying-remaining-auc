@@ -1,0 +1,2657 @@
+{
+  "protocol": {
+    "baseline": "first_oscillometric",
+    "added": "first_auscultatory",
+    "paths_per_seed": 512,
+    "seeds": [
+      2611262046,
+      2611262119
+    ],
+    "allocations": [
+      "proportional",
+      "equal"
+    ],
+    "threshold": "0.01",
+    "alpha": "0.05",
+    "budget_shares": [
+      "0.50",
+      "0.70",
+      "0.90",
+      "0.95",
+      "0.99",
+      "1.00"
+    ],
+    "witness_budget_share": "0.90",
+    "design": "Use the refined observable state and proxy cells on the same fixed NHANES roster as the nested measurement experiment. The first seed reuses its random orderings for the proportional verification paths. The second seed repeats the comparison after selecting the protocols and the two allocation rules. Both methods use the same random orderings in every cell, the same inference and the same total number of audit labels. Capacity-capped equal allocation redistributes excess equally among available cells. The nominal error is shared across both policies, all planned looks and all nonempty cells."
+  },
+  "results": [
+    {
+      "seed": 2611262046,
+      "paths": 512,
+      "audit_people": 2315,
+      "discordant_total": 703,
+      "same_input_truth": "8497/1323804",
+      "added_input_truth": "43109/2647608",
+      "all_looks_jointly_covered": {
+        "proportional": 512,
+        "equal": 512
+      },
+      "coverage_across_both_allocations": 512,
+      "budgets": [
+        {
+          "budget_share": "0.50",
+          "budget": 1158,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.10467681504024351,
+              "median_added_input_lower": 0.0,
+              "discordant_people_verified": 350,
+              "quotas": [
+                [
+                  259,
+                  13
+                ],
+                [
+                  65,
+                  4
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  37,
+                  2
+                ],
+                [
+                  86,
+                  7
+                ],
+                [
+                  9,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  18,
+                  1
+                ],
+                [
+                  81,
+                  29
+                ],
+                [
+                  49,
+                  22
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  26,
+                  10
+                ],
+                [
+                  109,
+                  47
+                ],
+                [
+                  45,
+                  17
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  32,
+                  15
+                ],
+                [
+                  110,
+                  48
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.09054367255372157,
+              "median_added_input_lower": 0.0011777824550718537,
+              "discordant_people_verified": 572,
+              "quotas": [
+                [
+                  65,
+                  26
+                ],
+                [
+                  65,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  65,
+                  4
+                ],
+                [
+                  65,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  65,
+                  57
+                ],
+                [
+                  65,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  65,
+                  64
+                ],
+                [
+                  64,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  64,
+                  64
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.70",
+          "budget": 1620,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.05920026659185684,
+              "median_added_input_lower": 0.001170691876286567,
+              "discordant_people_verified": 491,
+              "quotas": [
+                [
+                  362,
+                  18
+                ],
+                [
+                  91,
+                  6
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  52,
+                  3
+                ],
+                [
+                  120,
+                  10
+                ],
+                [
+                  13,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  16,
+                  1
+                ],
+                [
+                  25,
+                  1
+                ],
+                [
+                  113,
+                  40
+                ],
+                [
+                  68,
+                  31
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  36,
+                  14
+                ],
+                [
+                  153,
+                  66
+                ],
+                [
+                  63,
+                  24
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  45,
+                  21
+                ],
+                [
+                  154,
+                  67
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.032219460810151326,
+              "median_added_input_lower": 0.005195901496186761,
+              "discordant_people_verified": 694,
+              "quotas": [
+                [
+                  121,
+                  26
+                ],
+                [
+                  121,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  121,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  121,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  120,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  119,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.90",
+          "budget": 2084,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.024960970552194713,
+              "median_added_input_lower": 0.004692798319958156,
+              "discordant_people_verified": 632,
+              "quotas": [
+                [
+                  466,
+                  23
+                ],
+                [
+                  117,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  67,
+                  4
+                ],
+                [
+                  154,
+                  13
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  21,
+                  1
+                ],
+                [
+                  32,
+                  1
+                ],
+                [
+                  146,
+                  51
+                ],
+                [
+                  87,
+                  40
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  46,
+                  18
+                ],
+                [
+                  197,
+                  85
+                ],
+                [
+                  81,
+                  31
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  58,
+                  27
+                ],
+                [
+                  198,
+                  86
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006446644666466448,
+              "median_added_input_lower": 0.014157216750471118,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  287,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 512,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.95",
+          "budget": 2199,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 1,
+              "median_same_input_upper": 0.014852547685327955,
+              "median_added_input_lower": 0.007899759198840846,
+              "discordant_people_verified": 665,
+              "quotas": [
+                [
+                  492,
+                  24
+                ],
+                [
+                  123,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  71,
+                  4
+                ],
+                [
+                  163,
+                  14
+                ],
+                [
+                  18,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  22,
+                  1
+                ],
+                [
+                  34,
+                  1
+                ],
+                [
+                  154,
+                  54
+                ],
+                [
+                  92,
+                  42
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  49,
+                  19
+                ],
+                [
+                  208,
+                  90
+                ],
+                [
+                  85,
+                  33
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  61,
+                  28
+                ],
+                [
+                  209,
+                  91
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006435434350269318,
+              "median_added_input_lower": 0.014979107848673066,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  402,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 512,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.99",
+          "budget": 2292,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.00710901191137258,
+              "median_added_input_lower": 0.013960624835004307,
+              "discordant_people_verified": 691,
+              "quotas": [
+                [
+                  514,
+                  25
+                ],
+                [
+                  129,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  170,
+                  14
+                ],
+                [
+                  19,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  1
+                ],
+                [
+                  35,
+                  1
+                ],
+                [
+                  161,
+                  57
+                ],
+                [
+                  96,
+                  43
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  51,
+                  20
+                ],
+                [
+                  217,
+                  94
+                ],
+                [
+                  89,
+                  33
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  64,
+                  29
+                ],
+                [
+                  218,
+                  95
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006422349809563816,
+              "median_added_input_lower": 0.015779957820547245,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  495,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "1.00",
+          "budget": 2315,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006418623907049389,
+              "median_added_input_lower": 0.01628224419929234,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  518,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006418623907049389,
+              "median_added_input_lower": 0.01628224419929234,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  518,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        }
+      ],
+      "paired_witness": {
+        "reference_labels": 2084,
+        "path": 1,
+        "completion_counts": [
+          [
+            79,
+            18
+          ],
+          [
+            47,
+            8
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            57,
+            13
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            11,
+            1
+          ],
+          [
+            76,
+            53
+          ],
+          [
+            54,
+            41
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            24,
+            18
+          ],
+          [
+            107,
+            93
+          ],
+          [
+            55,
+            31
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            32,
+            25
+          ],
+          [
+            101,
+            82
+          ]
+        ],
+        "same_input_gap": "16760/665717",
+        "added_input_gain": "22391/1331434",
+        "challenger_gain": "26551/1331434",
+        "excluded_cells": [
+          {
+            "fine_state": 0,
+            "proxy_stratum": 1,
+            "completion_cases": 18,
+            "cell_size": 26,
+            "full_table_cases": 16,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              23,
+              15,
+              15,
+              18
+            ],
+            "equal": [
+              26,
+              16,
+              16,
+              16
+            ]
+          },
+          {
+            "fine_state": 1,
+            "proxy_stratum": 0,
+            "completion_cases": 47,
+            "cell_size": 130,
+            "full_table_cases": 39,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              117,
+              36,
+              36,
+              47
+            ],
+            "equal": [
+              130,
+              39,
+              39,
+              39
+            ]
+          },
+          {
+            "fine_state": 3,
+            "proxy_stratum": 0,
+            "completion_cases": 21,
+            "cell_size": 73,
+            "full_table_cases": 17,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              67,
+              15,
+              15,
+              21
+            ],
+            "equal": [
+              73,
+              17,
+              17,
+              17
+            ]
+          },
+          {
+            "fine_state": 4,
+            "proxy_stratum": 0,
+            "completion_cases": 57,
+            "cell_size": 171,
+            "full_table_cases": 52,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              154,
+              44,
+              44,
+              57
+            ],
+            "equal": [
+              171,
+              52,
+              52,
+              52
+            ]
+          },
+          {
+            "fine_state": 4,
+            "proxy_stratum": 1,
+            "completion_cases": 13,
+            "cell_size": 14,
+            "full_table_cases": 12,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              13,
+              12,
+              12,
+              13
+            ],
+            "equal": [
+              14,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "fine_state": 5,
+            "proxy_stratum": 0,
+            "completion_cases": 9,
+            "cell_size": 19,
+            "full_table_cases": 8,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              17,
+              7,
+              7,
+              9
+            ],
+            "equal": [
+              19,
+              8,
+              8,
+              8
+            ]
+          },
+          {
+            "fine_state": 7,
+            "proxy_stratum": 0,
+            "completion_cases": 1,
+            "cell_size": 23,
+            "full_table_cases": 2,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              21,
+              1,
+              1,
+              3
+            ],
+            "equal": [
+              23,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "fine_state": 7,
+            "proxy_stratum": 1,
+            "completion_cases": 0,
+            "cell_size": 2,
+            "full_table_cases": 1,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "equal": [
+              2,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "fine_state": 8,
+            "proxy_stratum": 0,
+            "completion_cases": 11,
+            "cell_size": 35,
+            "full_table_cases": 12,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              32,
+              11,
+              11,
+              14
+            ],
+            "equal": [
+              35,
+              12,
+              12,
+              12
+            ]
+          },
+          {
+            "fine_state": 8,
+            "proxy_stratum": 1,
+            "completion_cases": 1,
+            "cell_size": 2,
+            "full_table_cases": 2,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              1,
+              1,
+              1,
+              2
+            ],
+            "equal": [
+              2,
+              2,
+              2,
+              2
+            ]
+          },
+          {
+            "fine_state": 9,
+            "proxy_stratum": 0,
+            "completion_cases": 76,
+            "cell_size": 162,
+            "full_table_cases": 68,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              146,
+              62,
+              62,
+              76
+            ],
+            "equal": [
+              162,
+              68,
+              68,
+              68
+            ]
+          },
+          {
+            "fine_state": 10,
+            "proxy_stratum": 0,
+            "completion_cases": 54,
+            "cell_size": 97,
+            "full_table_cases": 50,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              87,
+              44,
+              44,
+              54
+            ],
+            "equal": [
+              97,
+              50,
+              50,
+              50
+            ]
+          },
+          {
+            "fine_state": 12,
+            "proxy_stratum": 0,
+            "completion_cases": 24,
+            "cell_size": 51,
+            "full_table_cases": 22,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              46,
+              19,
+              19,
+              24
+            ],
+            "equal": [
+              51,
+              22,
+              22,
+              22
+            ]
+          },
+          {
+            "fine_state": 13,
+            "proxy_stratum": 0,
+            "completion_cases": 107,
+            "cell_size": 218,
+            "full_table_cases": 99,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              197,
+              89,
+              90,
+              107
+            ],
+            "equal": [
+              218,
+              99,
+              99,
+              99
+            ]
+          },
+          {
+            "fine_state": 14,
+            "proxy_stratum": 0,
+            "completion_cases": 55,
+            "cell_size": 90,
+            "full_table_cases": 50,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              81,
+              46,
+              46,
+              55
+            ],
+            "equal": [
+              90,
+              50,
+              50,
+              50
+            ]
+          },
+          {
+            "fine_state": 14,
+            "proxy_stratum": 1,
+            "completion_cases": 31,
+            "cell_size": 33,
+            "full_table_cases": 30,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              31,
+              29,
+              29,
+              31
+            ],
+            "equal": [
+              33,
+              30,
+              30,
+              30
+            ]
+          },
+          {
+            "fine_state": 15,
+            "proxy_stratum": 1,
+            "completion_cases": 0,
+            "cell_size": 1,
+            "full_table_cases": 1,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "equal": [
+              1,
+              1,
+              1,
+              1
+            ]
+          },
+          {
+            "fine_state": 16,
+            "proxy_stratum": 0,
+            "completion_cases": 32,
+            "cell_size": 64,
+            "full_table_cases": 37,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              58,
+              32,
+              32,
+              38
+            ],
+            "equal": [
+              64,
+              37,
+              37,
+              37
+            ]
+          },
+          {
+            "fine_state": 16,
+            "proxy_stratum": 1,
+            "completion_cases": 25,
+            "cell_size": 30,
+            "full_table_cases": 27,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              27,
+              25,
+              25,
+              28
+            ],
+            "equal": [
+              30,
+              27,
+              27,
+              27
+            ]
+          },
+          {
+            "fine_state": 17,
+            "proxy_stratum": 0,
+            "completion_cases": 101,
+            "cell_size": 219,
+            "full_table_cases": 108,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              198,
+              99,
+              101,
+              118
+            ],
+            "equal": [
+              219,
+              108,
+              108,
+              108
+            ]
+          },
+          {
+            "fine_state": 17,
+            "proxy_stratum": 1,
+            "completion_cases": 82,
+            "cell_size": 96,
+            "full_table_cases": 88,
+            "excluded_by_revealed_labels": true,
+            "proportional": [
+              86,
+              78,
+              82,
+              88
+            ],
+            "equal": [
+              96,
+              88,
+              88,
+              88
+            ]
+          }
+        ],
+        "cell_entry_order": [
+          "quota",
+          "observed_cases",
+          "lower",
+          "upper"
+        ]
+      }
+    },
+    {
+      "seed": 2611262119,
+      "paths": 512,
+      "audit_people": 2315,
+      "discordant_total": 703,
+      "same_input_truth": "8497/1323804",
+      "added_input_truth": "43109/2647608",
+      "all_looks_jointly_covered": {
+        "proportional": 512,
+        "equal": 512
+      },
+      "coverage_across_both_allocations": 512,
+      "budgets": [
+        {
+          "budget_share": "0.50",
+          "budget": 1158,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.104958952996771,
+              "median_added_input_lower": 0.0,
+              "discordant_people_verified": 350,
+              "quotas": [
+                [
+                  259,
+                  13
+                ],
+                [
+                  65,
+                  4
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  37,
+                  2
+                ],
+                [
+                  86,
+                  7
+                ],
+                [
+                  9,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  11,
+                  1
+                ],
+                [
+                  18,
+                  1
+                ],
+                [
+                  81,
+                  29
+                ],
+                [
+                  49,
+                  22
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  26,
+                  10
+                ],
+                [
+                  109,
+                  47
+                ],
+                [
+                  45,
+                  17
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  32,
+                  15
+                ],
+                [
+                  110,
+                  48
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.0897289515331764,
+              "median_added_input_lower": 0.0011867389756427423,
+              "discordant_people_verified": 572,
+              "quotas": [
+                [
+                  65,
+                  26
+                ],
+                [
+                  65,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  65,
+                  4
+                ],
+                [
+                  65,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  65,
+                  57
+                ],
+                [
+                  65,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  65,
+                  64
+                ],
+                [
+                  64,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  64,
+                  64
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.70",
+          "budget": 1620,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.058855715462502275,
+              "median_added_input_lower": 0.001203159263356038,
+              "discordant_people_verified": 491,
+              "quotas": [
+                [
+                  362,
+                  18
+                ],
+                [
+                  91,
+                  6
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  52,
+                  3
+                ],
+                [
+                  120,
+                  10
+                ],
+                [
+                  13,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  16,
+                  1
+                ],
+                [
+                  25,
+                  1
+                ],
+                [
+                  113,
+                  40
+                ],
+                [
+                  68,
+                  31
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  36,
+                  14
+                ],
+                [
+                  153,
+                  66
+                ],
+                [
+                  63,
+                  24
+                ],
+                [
+                  2,
+                  0
+                ],
+                [
+                  45,
+                  21
+                ],
+                [
+                  154,
+                  67
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.03247711723594735,
+              "median_added_input_lower": 0.005215680479114141,
+              "discordant_people_verified": 694,
+              "quotas": [
+                [
+                  121,
+                  26
+                ],
+                [
+                  121,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  121,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  121,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  120,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  119,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.90",
+          "budget": 2084,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 0,
+              "median_same_input_upper": 0.025121469021895167,
+              "median_added_input_lower": 0.004678512022453271,
+              "discordant_people_verified": 632,
+              "quotas": [
+                [
+                  466,
+                  23
+                ],
+                [
+                  117,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  67,
+                  4
+                ],
+                [
+                  154,
+                  13
+                ],
+                [
+                  17,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  21,
+                  1
+                ],
+                [
+                  32,
+                  1
+                ],
+                [
+                  146,
+                  51
+                ],
+                [
+                  87,
+                  40
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  46,
+                  18
+                ],
+                [
+                  197,
+                  85
+                ],
+                [
+                  81,
+                  31
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  58,
+                  27
+                ],
+                [
+                  198,
+                  86
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006446644666466448,
+              "median_added_input_lower": 0.014157216750471118,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  287,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 512,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.95",
+          "budget": 2199,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 0,
+              "same_input_stop": 0,
+              "added_input_gain_above_threshold": 1,
+              "median_same_input_upper": 0.014722622016778727,
+              "median_added_input_lower": 0.007876971847346845,
+              "discordant_people_verified": 665,
+              "quotas": [
+                [
+                  492,
+                  24
+                ],
+                [
+                  123,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  71,
+                  4
+                ],
+                [
+                  163,
+                  14
+                ],
+                [
+                  18,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  22,
+                  1
+                ],
+                [
+                  34,
+                  1
+                ],
+                [
+                  154,
+                  54
+                ],
+                [
+                  92,
+                  42
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  49,
+                  19
+                ],
+                [
+                  208,
+                  90
+                ],
+                [
+                  85,
+                  33
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  61,
+                  28
+                ],
+                [
+                  209,
+                  91
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006435434350269318,
+              "median_added_input_lower": 0.014979107848673066,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  402,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 512,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "0.99",
+          "budget": 2292,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.007106162961333513,
+              "median_added_input_lower": 0.013936970099516485,
+              "discordant_people_verified": 691,
+              "quotas": [
+                [
+                  514,
+                  25
+                ],
+                [
+                  129,
+                  8
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  170,
+                  14
+                ],
+                [
+                  19,
+                  0
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  23,
+                  1
+                ],
+                [
+                  35,
+                  1
+                ],
+                [
+                  161,
+                  57
+                ],
+                [
+                  96,
+                  43
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  51,
+                  20
+                ],
+                [
+                  217,
+                  94
+                ],
+                [
+                  89,
+                  33
+                ],
+                [
+                  3,
+                  0
+                ],
+                [
+                  64,
+                  29
+                ],
+                [
+                  218,
+                  95
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006422349809563816,
+              "median_added_input_lower": 0.015779957820547245,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  495,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        },
+        {
+          "budget_share": "1.00",
+          "budget": 2315,
+          "results": [
+            {
+              "allocation": "proportional",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006418623907049389,
+              "median_added_input_lower": 0.01628224419929234,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  518,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            },
+            {
+              "allocation": "equal",
+              "both_decisions": 512,
+              "same_input_stop": 512,
+              "added_input_gain_above_threshold": 512,
+              "median_same_input_upper": 0.006418623907049389,
+              "median_added_input_lower": 0.01628224419929234,
+              "discordant_people_verified": 703,
+              "quotas": [
+                [
+                  518,
+                  26
+                ],
+                [
+                  130,
+                  9
+                ],
+                [
+                  0,
+                  0
+                ],
+                [
+                  73,
+                  4
+                ],
+                [
+                  171,
+                  14
+                ],
+                [
+                  19,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  23,
+                  2
+                ],
+                [
+                  35,
+                  2
+                ],
+                [
+                  162,
+                  57
+                ],
+                [
+                  97,
+                  43
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  51,
+                  21
+                ],
+                [
+                  218,
+                  94
+                ],
+                [
+                  90,
+                  33
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  64,
+                  30
+                ],
+                [
+                  219,
+                  96
+                ]
+              ]
+            }
+          ],
+          "only_equal": 0,
+          "only_proportional": 0
+        }
+      ],
+      "paired_witness": null
+    }
+  ]
+}

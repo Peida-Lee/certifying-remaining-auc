@@ -1,0 +1,3666 @@
+{
+  "protocol": {
+    "comparisons": [
+      [
+        "first_auscultatory",
+        "mean_auscultatory"
+      ],
+      [
+        "first_oscillometric",
+        "mean_oscillometric"
+      ],
+      [
+        "first_auscultatory",
+        "first_oscillometric"
+      ],
+      [
+        "first_oscillometric",
+        "first_auscultatory"
+      ]
+    ],
+    "alpha": "0.05",
+    "threshold": "0.01",
+    "paths": 512,
+    "seed": 2611262043,
+    "budget_shares": [
+      "0.50",
+      "0.70",
+      "0.90",
+      "0.95",
+      "0.99",
+      "1.00"
+    ],
+    "design": "Keep the baseline age and first blood pressure bins and append the additional blood pressure bin. Define the labels and roster as in the original NHANES audit. Train both frozen scores on the same original development records. Mask the reference labels with a uniform random ordering in each refined state by proxy cell. Use predetermined proportional quotas for each look and allocate error across cells and looks within each input comparison."
+  },
+  "validation": {
+    "boxes": 3600,
+    "nondegenerate_exact_tables": 142,
+    "compatible_completions": 39712
+  },
+  "panels": [
+    {
+      "baseline": "first_auscultatory",
+      "additional_measurement": "mean_auscultatory",
+      "audit_people": 2315,
+      "training_people": 1543,
+      "nonempty_fine_states": 14,
+      "truth": {
+        "same_input_headroom": "2449/1323804",
+        "measurement_headroom": "8297/2647608",
+        "frozen_challenger_gain": "-3869/2647608"
+      },
+      "all_targets_at_all_looks_covered": {
+        "confidence": 512,
+        "completion": 512
+      },
+      "looks": [
+        {
+          "reveal_fraction": "0.50",
+          "reference_labels": 1158,
+          "quotas": [
+            [
+              284,
+              15
+            ],
+            [
+              12,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              141,
+              10
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              100,
+              38
+            ],
+            [
+              8,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              15,
+              5
+            ],
+            [
+              168,
+              76
+            ],
+            [
+              6,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              8
+            ],
+            [
+              135,
+              58
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.1157191841803138,
+              "path_1": [
+                0.0,
+                0.10385072738772928
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.11912181880311895,
+              "path_1": [
+                0.0,
+                0.11936369386464263
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.03933276947589605,
+              "median_upper": 0.03833468645685727,
+              "path_1": [
+                -0.04030613535736875,
+                0.03812818890997259
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.8407809517754333,
+              "path_1": [
+                0.0,
+                0.8371832536051026
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.5,
+              "path_1": [
+                0.0,
+                0.5
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.07230106300504707,
+              "median_upper": 0.07063247602044566,
+              "path_1": [
+                -0.0734323003327787,
+                0.07025887843178037
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.70",
+          "reference_labels": 1620,
+          "quotas": [
+            [
+              397,
+              21
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              197,
+              14
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              140,
+              53
+            ],
+            [
+              11,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              21,
+              7
+            ],
+            [
+              235,
+              106
+            ],
+            [
+              9,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              32,
+              11
+            ],
+            [
+              189,
+              81
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.05158055476736512,
+              "path_1": [
+                0.0,
+                0.04042683160843813
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.054008873625227716,
+              "path_1": [
+                0.0,
+                0.051750853919072776
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.024447438367736544,
+              "median_upper": 0.022289347122654315,
+              "path_1": [
+                -0.025026305184919852,
+                0.021846096278575908
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.22488456788711075,
+              "path_1": [
+                0.0,
+                0.2154829171052379
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.1900507139446692,
+              "path_1": [
+                0.0,
+                0.1944995749568411
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.03591402836070025,
+              "median_upper": 0.03406637412620041,
+              "path_1": [
+                -0.03646730658790713,
+                0.03372590912978741
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.90",
+          "reference_labels": 2084,
+          "quotas": [
+            [
+              511,
+              27
+            ],
+            [
+              22,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              253,
+              18
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              41,
+              1
+            ],
+            [
+              180,
+              68
+            ],
+            [
+              15,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              27,
+              9
+            ],
+            [
+              303,
+              136
+            ],
+            [
+              12,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              41,
+              14
+            ],
+            [
+              243,
+              104
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 1,
+              "lower_above_threshold": 0,
+              "median_lower": 0.000616093132493349,
+              "median_upper": 0.014319167083537457,
+              "path_1": [
+                8.904626215219577e-05,
+                0.011390051139005115
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0003661344344432305,
+              "median_upper": 0.01482539817285801,
+              "path_1": [
+                0.00029519958335328766,
+                0.014671291036665528
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.00990057003209708,
+              "median_upper": 0.007248594536861707,
+              "path_1": [
+                -0.009714409746275411,
+                0.007418003639151357
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0004866397969846246,
+              "median_upper": 0.027162563880150814,
+              "path_1": [
+                0.0,
+                0.021491124481018323
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 1.2315215784971854e-05,
+              "median_upper": 0.023776923148531005,
+              "path_1": [
+                1.1942027427851494e-05,
+                0.021238625910548693
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 389,
+              "lower_above_threshold": 0,
+              "median_lower": -0.011786090340696092,
+              "median_upper": 0.009258200744465709,
+              "path_1": [
+                -0.011596676652661413,
+                0.009436065808119733
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.95",
+          "reference_labels": 2199,
+          "quotas": [
+            [
+              539,
+              28
+            ],
+            [
+              23,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              37,
+              2
+            ],
+            [
+              267,
+              19
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              43,
+              1
+            ],
+            [
+              190,
+              72
+            ],
+            [
+              16,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              29,
+              10
+            ],
+            [
+              320,
+              144
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              43,
+              15
+            ],
+            [
+              256,
+              110
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 350,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0011372206237996213,
+              "median_upper": 0.009374400020672777,
+              "path_1": [
+                0.0008314161237699468,
+                0.00825835455950352
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 430,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0007811028493839761,
+              "median_upper": 0.009458247257092958,
+              "path_1": [
+                0.0007338673005839423,
+                0.00947962287661945
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0061126397505584205,
+              "median_upper": 0.0034057313713633003,
+              "path_1": [
+                -0.00612924752463152,
+                0.0033599194932595455
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 109,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0011348623427688248,
+              "median_upper": 0.010934259194228274,
+              "path_1": [
+                0.0008294816338692024,
+                0.009636077474062891
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 123,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0005632725857530108,
+              "median_upper": 0.01042612169208937,
+              "path_1": [
+                0.0005131856137340598,
+                0.010309838129193796
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0065131063971459804,
+              "median_upper": 0.003809414162414099,
+              "path_1": [
+                -0.006553679834443012,
+                0.0037672474315264925
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.99",
+          "reference_labels": 2292,
+          "quotas": [
+            [
+              562,
+              29
+            ],
+            [
+              24,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              38,
+              2
+            ],
+            [
+              279,
+              20
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              45,
+              1
+            ],
+            [
+              198,
+              75
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              334,
+              150
+            ],
+            [
+              13,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              45,
+              16
+            ],
+            [
+              267,
+              115
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0016238637100385535,
+              "median_upper": 0.0030149262648925907,
+              "path_1": [
+                0.001623303218571674,
+                0.0028332599288960728
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.002249622926093514,
+              "median_upper": 0.003997697501063562,
+              "path_1": [
+                0.0024809258103704506,
+                0.004470481578513235
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0027936974981755663,
+              "median_upper": 7.763052642468406e-06,
+              "path_1": [
+                -0.0023322935632632737,
+                0.0004665343873302428
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0016235821921525354,
+              "median_upper": 0.0030149262648925907,
+              "path_1": [
+                0.00162302678672343,
+                0.0028332599288960728
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0022398008194632318,
+              "median_upper": 0.004002997480384394,
+              "path_1": [
+                0.0024710846550879705,
+                0.004475778805944397
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0028031657328310474,
+              "median_upper": 7.763052642468406e-06,
+              "path_1": [
+                -0.002341752897961778,
+                0.0004665343873302428
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "1.00",
+          "reference_labels": 2315,
+          "quotas": [
+            [
+              568,
+              29
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              38,
+              2
+            ],
+            [
+              281,
+              21
+            ],
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              46,
+              2
+            ],
+            [
+              199,
+              75
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              30,
+              10
+            ],
+            [
+              336,
+              151
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              46,
+              16
+            ],
+            [
+              269,
+              115
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0018499717480835532,
+              "median_upper": 0.0018499717480835532,
+              "path_1": [
+                0.0018499717480835532,
+                0.0018499717480835532
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0031337720689769786,
+              "median_upper": 0.0031337720689769786,
+              "path_1": [
+                0.0031337720689769786,
+                0.0031337720689769786
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0014613190472305567,
+              "median_upper": -0.0014613190472305567,
+              "path_1": [
+                -0.0014613190472305567,
+                -0.0014613190472305567
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0018499717480835532,
+              "median_upper": 0.0018499717480835532,
+              "path_1": [
+                0.0018499717480835532,
+                0.0018499717480835532
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0031337720689769786,
+              "median_upper": 0.0031337720689769786,
+              "path_1": [
+                0.0031337720689769786,
+                0.0031337720689769786
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0014613190472305567,
+              "median_upper": -0.0014613190472305567,
+              "path_1": [
+                -0.0014613190472305567,
+                -0.0014613190472305567
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "baseline": "first_oscillometric",
+      "additional_measurement": "mean_oscillometric",
+      "audit_people": 2315,
+      "training_people": 1543,
+      "nonempty_fine_states": 14,
+      "truth": {
+        "same_input_headroom": "8497/1323804",
+        "measurement_headroom": "4867/661902",
+        "frozen_challenger_gain": "1311/220634"
+      },
+      "all_targets_at_all_looks_covered": {
+        "confidence": 512,
+        "completion": 512
+      },
+      "looks": [
+        {
+          "reveal_fraction": "0.50",
+          "reference_labels": 1158,
+          "quotas": [
+            [
+              311,
+              17
+            ],
+            [
+              14,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              12,
+              1
+            ],
+            [
+              117,
+              8
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              120,
+              45
+            ],
+            [
+              12,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              154,
+              64
+            ],
+            [
+              12,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              20,
+              7
+            ],
+            [
+              124,
+              57
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.13712437018555967,
+              "path_1": [
+                0.0,
+                0.12404967926937513
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.12626967695335545,
+              "path_1": [
+                0.0,
+                0.12793527667735488
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.03775318610949146,
+              "median_upper": 0.05518811954610259,
+              "path_1": [
+                -0.038332888689778064,
+                0.05369238719896373
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.8586237684363462,
+              "path_1": [
+                0.0,
+                0.8455512512273781
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.5,
+              "path_1": [
+                0.0,
+                0.5
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.08005926802924587,
+              "median_upper": 0.08880214152404484,
+              "path_1": [
+                -0.08036452861160708,
+                0.0877857346972539
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.70",
+          "reference_labels": 1620,
+          "quotas": [
+            [
+              435,
+              24
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              17,
+              1
+            ],
+            [
+              164,
+              11
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              6,
+              0
+            ],
+            [
+              36,
+              3
+            ],
+            [
+              168,
+              63
+            ],
+            [
+              17,
+              9
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              9
+            ],
+            [
+              215,
+              89
+            ],
+            [
+              17,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              28,
+              10
+            ],
+            [
+              173,
+              80
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0011621085440727986,
+              "median_upper": 0.06971200923830206,
+              "path_1": [
+                0.0011621085440727986,
+                0.06655302631284934
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0001739057744180874,
+              "median_upper": 0.06365928581273234,
+              "path_1": [
+                0.0,
+                0.0628704883023855
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.020857243092112322,
+              "median_upper": 0.03389596358511558,
+              "path_1": [
+                -0.020272513399027674,
+                0.033379060807165725
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.23460987580391274,
+              "path_1": [
+                0.0,
+                0.22916467265421475
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.18401140807158006,
+              "path_1": [
+                0.0,
+                0.18187742870716644
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.03646080140595177,
+              "median_upper": 0.045127681192134284,
+              "path_1": [
+                -0.03681150012964706,
+                0.04478958020454652
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.90",
+          "reference_labels": 2084,
+          "quotas": [
+            [
+              559,
+              31
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              211,
+              14
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              46,
+              4
+            ],
+            [
+              216,
+              81
+            ],
+            [
+              22,
+              12
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              12
+            ],
+            [
+              277,
+              115
+            ],
+            [
+              22,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              36,
+              13
+            ],
+            [
+              222,
+              103
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0038459636964080354,
+              "median_upper": 0.026747367207100865,
+              "path_1": [
+                0.004123507734569388,
+                0.02779525632958617
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.001735753714534336,
+              "median_upper": 0.026602100283168728,
+              "path_1": [
+                0.0013854746597283213,
+                0.02693641413962705
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.004871762520064806,
+              "median_upper": 0.015013101625518364,
+              "path_1": [
+                -0.004824593117262536,
+                0.015033392153574675
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0035579777967855047,
+              "median_upper": 0.04208665352642119,
+              "path_1": [
+                0.0038318980509118483,
+                0.04310347503771816
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0009025560416955887,
+              "median_upper": 0.03712108583376451,
+              "path_1": [
+                0.0005508260151096502,
+                0.03629014733365205
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.007415581776794619,
+              "median_upper": 0.01654924240484779,
+              "path_1": [
+                -0.0073818164320793725,
+                0.016559902025915327
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.95",
+          "reference_labels": 2199,
+          "quotas": [
+            [
+              590,
+              33
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              223,
+              15
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              49,
+              4
+            ],
+            [
+              228,
+              86
+            ],
+            [
+              23,
+              13
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              13
+            ],
+            [
+              292,
+              121
+            ],
+            [
+              23,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              38,
+              14
+            ],
+            [
+              234,
+              109
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0048789413612141405,
+              "median_upper": 0.014638202375622352,
+              "path_1": [
+                0.005364999955010483,
+                0.015914120178677365
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0025968672502357224,
+              "median_upper": 0.01577231699540982,
+              "path_1": [
+                0.002571525834480566,
+                0.015456980023089581
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 167,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0007810083413389204,
+              "median_upper": 0.010404892890780042,
+              "path_1": [
+                -0.00048764158381716223,
+                0.010798649396758004
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.004868361189598199,
+              "median_upper": 0.01812269402691742,
+              "path_1": [
+                0.005354000047890427,
+                0.018806955480404106
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.00222245099920156,
+              "median_upper": 0.018507592152921297,
+              "path_1": [
+                0.002262822661749916,
+                0.017913768295253544
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 95,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0013260408223708026,
+              "median_upper": 0.010714596842878002,
+              "path_1": [
+                -0.0010260769416415398,
+                0.011002737223490022
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.99",
+          "reference_labels": 2292,
+          "quotas": [
+            [
+              617,
+              33
+            ],
+            [
+              26,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              1
+            ],
+            [
+              233,
+              16
+            ],
+            [
+              4,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              51,
+              4
+            ],
+            [
+              238,
+              89
+            ],
+            [
+              24,
+              13
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              25,
+              13
+            ],
+            [
+              305,
+              127
+            ],
+            [
+              24,
+              5
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              39,
+              14
+            ],
+            [
+              245,
+              113
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006217948717948718,
+              "median_upper": 0.00657997403160145,
+              "path_1": [
+                0.006262173097680252,
+                0.006623514270573094
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 496,
+              "lower_above_threshold": 0,
+              "median_lower": 0.004938641489007149,
+              "median_upper": 0.00876327068941703,
+              "path_1": [
+                0.004466735408865332,
+                0.008208797032326444
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0030890003511544707,
+              "median_upper": 0.007253071182430595,
+              "path_1": [
+                0.002369796848712893,
+                0.006527746233628586
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006217948717948718,
+              "median_upper": 0.00657997403160145,
+              "path_1": [
+                0.006262173097680252,
+                0.006623514270573094
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 496,
+              "lower_above_threshold": 0,
+              "median_lower": 0.004938641489007149,
+              "median_upper": 0.00876327068941703,
+              "path_1": [
+                0.004466735408865332,
+                0.008208797032326444
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0030890003511544707,
+              "median_upper": 0.007253071182430595,
+              "path_1": [
+                0.002369796848712893,
+                0.006527746233628586
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "1.00",
+          "reference_labels": 2315,
+          "quotas": [
+            [
+              621,
+              33
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              24,
+              2
+            ],
+            [
+              234,
+              17
+            ],
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              8,
+              0
+            ],
+            [
+              51,
+              4
+            ],
+            [
+              240,
+              89
+            ],
+            [
+              25,
+              13
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              27,
+              13
+            ],
+            [
+              308,
+              128
+            ],
+            [
+              24,
+              7
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              39,
+              14
+            ],
+            [
+              247,
+              113
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006418623905049388,
+              "median_upper": 0.006418623905049388,
+              "path_1": [
+                0.006418623905049388,
+                0.006418623905049388
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.007353052264534629,
+              "median_upper": 0.007353052264534629,
+              "path_1": [
+                0.007353052264534629,
+                0.007353052264534629
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.005941967239863303,
+              "median_upper": 0.005941967239863303,
+              "path_1": [
+                0.005941967239863303,
+                0.005941967239863303
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006418623905049388,
+              "median_upper": 0.006418623905049388,
+              "path_1": [
+                0.006418623905049388,
+                0.006418623905049388
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.007353052264534629,
+              "median_upper": 0.007353052264534629,
+              "path_1": [
+                0.007353052264534629,
+                0.007353052264534629
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.005941967239863303,
+              "median_upper": 0.005941967239863303,
+              "path_1": [
+                0.005941967239863303,
+                0.005941967239863303
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "baseline": "first_auscultatory",
+      "additional_measurement": "first_oscillometric",
+      "audit_people": 2315,
+      "training_people": 1543,
+      "nonempty_fine_states": 17,
+      "truth": {
+        "same_input_headroom": "2449/1323804",
+        "measurement_headroom": "1485/220634",
+        "frozen_challenger_gain": "-2443/441268"
+      },
+      "all_targets_at_all_looks_covered": {
+        "confidence": 512,
+        "completion": 512
+      },
+      "looks": [
+        {
+          "reveal_fraction": "0.50",
+          "reference_labels": 1158,
+          "quotas": [
+            [
+              259,
+              13
+            ],
+            [
+              37,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              65,
+              4
+            ],
+            [
+              86,
+              7
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              18,
+              1
+            ],
+            [
+              81,
+              29
+            ],
+            [
+              26,
+              10
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              49,
+              22
+            ],
+            [
+              109,
+              47
+            ],
+            [
+              32,
+              15
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              45,
+              17
+            ],
+            [
+              110,
+              48
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.16579486655144587,
+              "path_1": [
+                0.0,
+                0.1715698001002954
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.16874354272597247,
+              "path_1": [
+                0.0,
+                0.16669723372547768
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.06559582695197812,
+              "median_upper": 0.05581918360440169,
+              "path_1": [
+                -0.06224383475713807,
+                0.06147744328260087
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.8424356264204045,
+              "path_1": [
+                0.0,
+                0.858074503582955
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.5,
+              "path_1": [
+                0.0,
+                0.5
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.12334793092818155,
+              "median_upper": 0.11597242974242235,
+              "path_1": [
+                -0.12143263497620481,
+                0.12143755812045293
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.70",
+          "reference_labels": 1620,
+          "quotas": [
+            [
+              362,
+              18
+            ],
+            [
+              52,
+              3
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              91,
+              6
+            ],
+            [
+              120,
+              10
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              113,
+              40
+            ],
+            [
+              36,
+              14
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              68,
+              31
+            ],
+            [
+              153,
+              66
+            ],
+            [
+              45,
+              21
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              63,
+              24
+            ],
+            [
+              154,
+              67
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.07023686268046707,
+              "path_1": [
+                0.0,
+                0.0785714517769136
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.0822572724046218,
+              "path_1": [
+                0.0,
+                0.08496665139745752
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.04163260596857832,
+              "median_upper": 0.03138724358719393,
+              "path_1": [
+                -0.04039030697607932,
+                0.03322230669018775
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.225512843329091,
+              "path_1": [
+                0.0,
+                0.23028102958911453
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.21447201544742486,
+              "path_1": [
+                0.0,
+                0.21181676432252014
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.06290759320568873,
+              "median_upper": 0.05347714254260516,
+              "path_1": [
+                -0.06160497844726323,
+                0.05498166668696934
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.90",
+          "reference_labels": 2084,
+          "quotas": [
+            [
+              466,
+              23
+            ],
+            [
+              67,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              117,
+              8
+            ],
+            [
+              154,
+              13
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              146,
+              51
+            ],
+            [
+              46,
+              18
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              87,
+              40
+            ],
+            [
+              197,
+              85
+            ],
+            [
+              58,
+              27
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              81,
+              31
+            ],
+            [
+              198,
+              86
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0004446935724962631,
+              "median_upper": 0.01860024340587325,
+              "path_1": [
+                0.00026694462805715156,
+                0.020979757298165258
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0015241077646369638,
+              "median_upper": 0.027702231896241034,
+              "path_1": [
+                0.0015736273662360657,
+                0.02742434729557937
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 356,
+              "lower_above_threshold": 0,
+              "median_lower": -0.021025040231064565,
+              "median_upper": 0.009473859599779984,
+              "path_1": [
+                -0.021005693598611364,
+                0.009656820163112232
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.000359010415033953,
+              "median_upper": 0.025992343275104864,
+              "path_1": [
+                0.00022391334851963422,
+                0.028701536068442543
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0005846283529528302,
+              "median_upper": 0.03592183619347397,
+              "path_1": [
+                0.0005922508068344325,
+                0.0357958390044721
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 14,
+              "lower_above_threshold": 0,
+              "median_lower": -0.023513496066443436,
+              "median_upper": 0.012126539267333696,
+              "path_1": [
+                -0.023489791950223604,
+                0.012179272797977835
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.95",
+          "reference_labels": 2199,
+          "quotas": [
+            [
+              492,
+              24
+            ],
+            [
+              71,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              123,
+              8
+            ],
+            [
+              163,
+              14
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              154,
+              54
+            ],
+            [
+              49,
+              19
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              92,
+              42
+            ],
+            [
+              208,
+              90
+            ],
+            [
+              61,
+              28
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              85,
+              33
+            ],
+            [
+              209,
+              91
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 270,
+              "lower_above_threshold": 0,
+              "median_lower": 0.001145679056806774,
+              "median_upper": 0.009921170689465929,
+              "path_1": [
+                0.0010521295311686813,
+                0.011198529175779083
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.002264292059106215,
+              "median_upper": 0.017732608120063362,
+              "path_1": [
+                0.002358104996977846,
+                0.017737690787633705
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.014742748618379422,
+              "median_upper": 0.002700692133255002,
+              "path_1": [
+                -0.014656662494440854,
+                0.0027853045954087177
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 145,
+              "lower_above_threshold": 0,
+              "median_lower": 0.001143606066279723,
+              "median_upper": 0.010632289999335402,
+              "path_1": [
+                0.0010503273757387103,
+                0.011889848927718712
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0018303574380091146,
+              "median_upper": 0.018806790312919486,
+              "path_1": [
+                0.0019217322690814464,
+                0.018895889065805232
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.015258807904916044,
+              "median_upper": 0.0032814494007135054,
+              "path_1": [
+                -0.015179498709836294,
+                0.003366126587467287
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.99",
+          "reference_labels": 2292,
+          "quotas": [
+            [
+              514,
+              25
+            ],
+            [
+              73,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              129,
+              8
+            ],
+            [
+              170,
+              14
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              35,
+              1
+            ],
+            [
+              161,
+              57
+            ],
+            [
+              51,
+              20
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              96,
+              43
+            ],
+            [
+              217,
+              94
+            ],
+            [
+              64,
+              29
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              89,
+              33
+            ],
+            [
+              218,
+              95
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0017600113364327622,
+              "median_upper": 0.0027172883780053423,
+              "path_1": [
+                0.0017603165101857114,
+                0.0023443463090175552
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 153,
+              "lower_above_threshold": 0,
+              "median_lower": 0.005132743469475682,
+              "median_upper": 0.010203842139980627,
+              "path_1": [
+                0.005138465667420047,
+                0.010002468530028228
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.009226509589406219,
+              "median_upper": -0.0033474284301293813,
+              "path_1": [
+                -0.009352018439767868,
+                -0.003472384516451986
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0017600113364327622,
+              "median_upper": 0.0027172883780053423,
+              "path_1": [
+                0.0017603165101857114,
+                0.0023443463090175552
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 153,
+              "lower_above_threshold": 0,
+              "median_lower": 0.005132743469475682,
+              "median_upper": 0.010203842139980627,
+              "path_1": [
+                0.005138465667420047,
+                0.010002468530028228
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.009226509589406219,
+              "median_upper": -0.0033474284301293813,
+              "path_1": [
+                -0.009352018439767868,
+                -0.003472384516451986
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "1.00",
+          "reference_labels": 2315,
+          "quotas": [
+            [
+              518,
+              26
+            ],
+            [
+              73,
+              4
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              130,
+              9
+            ],
+            [
+              171,
+              14
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              162,
+              57
+            ],
+            [
+              51,
+              21
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              97,
+              43
+            ],
+            [
+              218,
+              94
+            ],
+            [
+              64,
+              30
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              90,
+              33
+            ],
+            [
+              219,
+              96
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0018499717480835532,
+              "median_upper": 0.0018499717480835532,
+              "path_1": [
+                0.0018499717480835532,
+                0.0018499717480835532
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006730603624101453,
+              "median_upper": 0.006730603624101453,
+              "path_1": [
+                0.006730603624101453,
+                0.006730603624101453
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.00553631806521207,
+              "median_upper": -0.00553631806521207,
+              "path_1": [
+                -0.00553631806521207,
+                -0.00553631806521207
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0018499717480835532,
+              "median_upper": 0.0018499717480835532,
+              "path_1": [
+                0.0018499717480835532,
+                0.0018499717480835532
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006730603624101453,
+              "median_upper": 0.006730603624101453,
+              "path_1": [
+                0.006730603624101453,
+                0.006730603624101453
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": -0.00553631806521207,
+              "median_upper": -0.00553631806521207,
+              "path_1": [
+                -0.00553631806521207,
+                -0.00553631806521207
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "baseline": "first_oscillometric",
+      "additional_measurement": "first_auscultatory",
+      "audit_people": 2315,
+      "training_people": 1543,
+      "nonempty_fine_states": 17,
+      "truth": {
+        "same_input_headroom": "8497/1323804",
+        "measurement_headroom": "43109/2647608",
+        "frozen_challenger_gain": "22727/2647608"
+      },
+      "all_targets_at_all_looks_covered": {
+        "confidence": 512,
+        "completion": 512
+      },
+      "looks": [
+        {
+          "reveal_fraction": "0.50",
+          "reference_labels": 1158,
+          "quotas": [
+            [
+              259,
+              13
+            ],
+            [
+              65,
+              4
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              37,
+              2
+            ],
+            [
+              86,
+              7
+            ],
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              11,
+              1
+            ],
+            [
+              18,
+              1
+            ],
+            [
+              81,
+              29
+            ],
+            [
+              49,
+              22
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              26,
+              10
+            ],
+            [
+              109,
+              47
+            ],
+            [
+              45,
+              17
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              32,
+              15
+            ],
+            [
+              110,
+              48
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.18171351505591843,
+              "path_1": [
+                0.0,
+                0.18324771375656113
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.1831390571158182,
+              "path_1": [
+                0.0,
+                0.17239994902973207
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.11123265821323244,
+              "median_upper": 0.1243618565944294,
+              "path_1": [
+                -0.10526931328037313,
+                0.1289386314483062
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.8592775140247193,
+              "path_1": [
+                0.0,
+                0.8590895361380798
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.5,
+              "path_1": [
+                0.0,
+                0.5
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.24802243213965597,
+              "median_upper": 0.2606914993736654,
+              "path_1": [
+                -0.2444492988133765,
+                0.26457713052858683
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.70",
+          "reference_labels": 1620,
+          "quotas": [
+            [
+              362,
+              18
+            ],
+            [
+              91,
+              6
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              52,
+              3
+            ],
+            [
+              120,
+              10
+            ],
+            [
+              13,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              16,
+              1
+            ],
+            [
+              25,
+              1
+            ],
+            [
+              113,
+              40
+            ],
+            [
+              68,
+              31
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              36,
+              14
+            ],
+            [
+              153,
+              66
+            ],
+            [
+              63,
+              24
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              45,
+              21
+            ],
+            [
+              154,
+              67
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.08591688265207512,
+              "path_1": [
+                0.0010210433450813028,
+                0.09356722287137216
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.001312130263635183,
+              "median_upper": 0.09795528991551959,
+              "path_1": [
+                0.0009673042216559711,
+                0.0937713384276665
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.0635940861537303,
+              "median_upper": 0.07753685871857754,
+              "path_1": [
+                -0.06383520500372379,
+                0.07577005751088209
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.23442551699550496,
+              "path_1": [
+                0.0,
+                0.23062773916895607
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0,
+              "median_upper": 0.220496418278617,
+              "path_1": [
+                0.0,
+                0.20691132928159575
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.11623404604056467,
+              "median_upper": 0.1297121950401774,
+              "path_1": [
+                -0.11814518317740973,
+                0.12962714909308665
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.90",
+          "reference_labels": 2084,
+          "quotas": [
+            [
+              466,
+              23
+            ],
+            [
+              117,
+              8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              67,
+              4
+            ],
+            [
+              154,
+              13
+            ],
+            [
+              17,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              32,
+              1
+            ],
+            [
+              146,
+              51
+            ],
+            [
+              87,
+              40
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              46,
+              18
+            ],
+            [
+              197,
+              85
+            ],
+            [
+              81,
+              31
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              58,
+              27
+            ],
+            [
+              198,
+              86
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0031051975012307814,
+              "median_upper": 0.033542899153978886,
+              "path_1": [
+                0.0034234282740178397,
+                0.03373642527102989
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.004735083445305069,
+              "median_upper": 0.04735916751180898,
+              "path_1": [
+                0.004962026717397417,
+                0.04871490242304362
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.022477023908776754,
+              "median_upper": 0.03757360863565072,
+              "path_1": [
+                -0.022889808284786234,
+                0.037292845492438734
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0030489488776733347,
+              "median_upper": 0.04378742573164341,
+              "path_1": [
+                0.0033699210475640284,
+                0.04444060472472323
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0028074037681470572,
+              "median_upper": 0.05631548071488558,
+              "path_1": [
+                0.0030396463934007764,
+                0.05834998941482671
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.028651117531040667,
+              "median_upper": 0.04441661191848313,
+              "path_1": [
+                -0.029062916402037335,
+                0.044109428898768385
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.95",
+          "reference_labels": 2199,
+          "quotas": [
+            [
+              492,
+              24
+            ],
+            [
+              123,
+              8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              71,
+              4
+            ],
+            [
+              163,
+              14
+            ],
+            [
+              18,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              22,
+              1
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              154,
+              54
+            ],
+            [
+              92,
+              42
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              49,
+              19
+            ],
+            [
+              208,
+              90
+            ],
+            [
+              85,
+              33
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              61,
+              28
+            ],
+            [
+              209,
+              91
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.004203019740072563,
+              "median_upper": 0.01776414933281819,
+              "path_1": [
+                0.004504910217034295,
+                0.015448644626049089
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 1,
+              "median_lower": 0.007976420459718357,
+              "median_upper": 0.03388695124186455,
+              "path_1": [
+                0.007844563334444174,
+                0.032806358306268726
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.008482820069592242,
+              "median_upper": 0.024995036419019727,
+              "path_1": [
+                -0.010150566480927685,
+                0.023345231040612986
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.00419606909552065,
+              "median_upper": 0.019121331204382842,
+              "path_1": [
+                0.0044964325205493405,
+                0.016994323476043353
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": 0.007109551033531027,
+              "median_upper": 0.03508282110216741,
+              "path_1": [
+                0.007041314438627666,
+                0.03401776519052523
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 0,
+              "median_lower": -0.009903299381381094,
+              "median_upper": 0.02598077807925916,
+              "path_1": [
+                -0.011610131307929969,
+                0.02434016539159433
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "0.99",
+          "reference_labels": 2292,
+          "quotas": [
+            [
+              514,
+              25
+            ],
+            [
+              129,
+              8
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              73,
+              4
+            ],
+            [
+              170,
+              14
+            ],
+            [
+              19,
+              0
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              23,
+              1
+            ],
+            [
+              35,
+              1
+            ],
+            [
+              161,
+              57
+            ],
+            [
+              96,
+              43
+            ],
+            [
+              5,
+              1
+            ],
+            [
+              51,
+              20
+            ],
+            [
+              217,
+              94
+            ],
+            [
+              89,
+              33
+            ],
+            [
+              3,
+              0
+            ],
+            [
+              64,
+              29
+            ],
+            [
+              218,
+              95
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.00533314633767495,
+              "median_upper": 0.007117831235145939,
+              "path_1": [
+                0.005680995475113122,
+                0.00746780842776043
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 512,
+              "median_lower": 0.013960624835004307,
+              "median_upper": 0.020939776391945747,
+              "path_1": [
+                0.014947209653092005,
+                0.021675052611005812
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 1,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0038129338444394074,
+              "median_upper": 0.011643843816328207,
+              "path_1": [
+                0.004004147812971343,
+                0.011835014309890566
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.00533314633767495,
+              "median_upper": 0.007117831235145939,
+              "path_1": [
+                0.005680995475113122,
+                0.00746780842776043
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 512,
+              "median_lower": 0.013960624835004307,
+              "median_upper": 0.020939776391945747,
+              "path_1": [
+                0.014947209653092005,
+                0.021675052611005812
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 1,
+              "lower_above_threshold": 0,
+              "median_lower": 0.0038129338444394074,
+              "median_upper": 0.011643843816328207,
+              "path_1": [
+                0.004004147812971343,
+                0.011835014309890566
+              ]
+            }
+          }
+        },
+        {
+          "reveal_fraction": "1.00",
+          "reference_labels": 2315,
+          "quotas": [
+            [
+              518,
+              26
+            ],
+            [
+              130,
+              9
+            ],
+            [
+              0,
+              0
+            ],
+            [
+              73,
+              4
+            ],
+            [
+              171,
+              14
+            ],
+            [
+              19,
+              1
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              23,
+              2
+            ],
+            [
+              35,
+              2
+            ],
+            [
+              162,
+              57
+            ],
+            [
+              97,
+              43
+            ],
+            [
+              6,
+              2
+            ],
+            [
+              51,
+              21
+            ],
+            [
+              218,
+              94
+            ],
+            [
+              90,
+              33
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              64,
+              30
+            ],
+            [
+              219,
+              96
+            ]
+          ],
+          "confidence": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006418623905049388,
+              "median_upper": 0.006418623905049388,
+              "path_1": [
+                0.006418623905049388,
+                0.006418623905049388
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 512,
+              "median_lower": 0.01628224419929234,
+              "median_upper": 0.01628224419929234,
+              "path_1": [
+                0.01628224419929234,
+                0.01628224419929234
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.008583974666944653,
+              "median_upper": 0.008583974666944653,
+              "path_1": [
+                0.008583974666944653,
+                0.008583974666944653
+              ]
+            }
+          },
+          "completion": {
+            "same_input_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.006418623905049388,
+              "median_upper": 0.006418623905049388,
+              "path_1": [
+                0.006418623905049388,
+                0.006418623905049388
+              ]
+            },
+            "measurement_headroom": {
+              "covered": 512,
+              "upper_at_most_threshold": 0,
+              "lower_above_threshold": 512,
+              "median_lower": 0.01628224419929234,
+              "median_upper": 0.01628224419929234,
+              "path_1": [
+                0.01628224419929234,
+                0.01628224419929234
+              ]
+            },
+            "frozen_challenger_gain": {
+              "covered": 512,
+              "upper_at_most_threshold": 512,
+              "lower_above_threshold": 0,
+              "median_lower": 0.008583974666944653,
+              "median_upper": 0.008583974666944653,
+              "path_1": [
+                0.008583974666944653,
+                0.008583974666944653
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

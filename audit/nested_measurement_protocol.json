@@ -1,0 +1,14 @@
+{
+  "comparisons": [
+    ["first_auscultatory", "mean_auscultatory"],
+    ["first_oscillometric", "mean_oscillometric"],
+    ["first_auscultatory", "first_oscillometric"],
+    ["first_oscillometric", "first_auscultatory"]
+  ],
+  "alpha": "0.05",
+  "threshold": "0.01",
+  "paths": 512,
+  "seed": 2611262043,
+  "budget_shares": ["0.50", "0.70", "0.90", "0.95", "0.99", "1.00"],
+  "design": "Keep the baseline age and first blood pressure bins and append the additional blood pressure bin. Define the labels and roster as in the original NHANES audit. Train both frozen scores on the same original development records. Mask the reference labels with a uniform random ordering in each refined state by proxy cell. Use predetermined proportional quotas for each look and allocate error across cells and looks within each input comparison."
+}

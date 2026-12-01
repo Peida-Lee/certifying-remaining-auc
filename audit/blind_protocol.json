@@ -1,0 +1,17 @@
+{
+  "alpha": 0.05,
+  "minimum_useful_gain": 0.01,
+  "rank_enumeration_cap": 4096,
+  "case_and_control_sizes": [256, 1024, 4096, 16384, 65536],
+  "qualification_repetitions": 32,
+  "evaluation_repetitions": 2000,
+  "box_projection_evaluation_repetitions": 192,
+  "qualification_seed": 261121410,
+  "evaluation_seed": 261121411,
+  "sampling": "Independent fixed-size sampling from each of the case and control distributions. Both frozen controls and both challenges score the same counts.",
+  "audit_inputs": "The blinded estimator sees case/control multinomial counts and fixed state score vectors.",
+  "scoring": "Population oracle and exact gains are read only in the scoring entry point. An upper below the gain threshold is a stop. Record coverage, stops, and upper quantiles.",
+  "primary_comparison": "Shared cell-region exact direct projection versus shared cell-region split projection on prespecified paired replicates.",
+  "model_sources": "The two coefficient vectors come from the previous frozen v299 audit. The omitted first term and the cross-tier tie are constructed challenge scores.",
+  "execution": "Local single process. These seeds are specific to this audit."
+}

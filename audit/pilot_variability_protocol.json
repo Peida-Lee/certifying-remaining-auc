@@ -1,0 +1,12 @@
+{
+  "pilot_seed": 2611261844,
+  "independent_pilots": 128,
+  "fixed_verification_budget_fraction": 0.70,
+  "paths_per_pilot": 512,
+  "methods": ["proportional", "targeted_equal", "contrast"],
+  "verification_paths": "All pilots and methods share the original 512 within-cell reveal orders, with paired ranks across the two outcome tables.",
+  "pilot_design": "Each pilot is an independent redraw from the original state, true-outcome and proxy probabilities, with 320 pilot labels per state.",
+  "bootstrap_seed": 2611261845,
+  "bootstrap_repetitions": 2048,
+  "bootstrap_design": "Independently resample the pilots and the shared verification orders to describe Monte Carlo uncertainty in the mean stopping probability."
+}

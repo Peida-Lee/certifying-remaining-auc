@@ -1,0 +1,341 @@
+{
+  "alpha": 0.05,
+  "tolerance": 0.01,
+  "and_channel": [
+    {
+      "scenario": "separated_null",
+      "reference_pairs": 100,
+      "validation_h": 0.06,
+      "target_h": 0.06,
+      "true_gap": 0.0,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9999999999999999,
+      "stop_probability": 0.14598406723848598,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.03163291197029042
+    },
+    {
+      "scenario": "below_threshold",
+      "reference_pairs": 100,
+      "validation_h": 0.044,
+      "target_h": 0.044,
+      "true_gap": 0.008000000000000007,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9676155550983292,
+      "stop_probability": 0.03238444490166961,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.04374530399743487
+    },
+    {
+      "scenario": "above_threshold",
+      "reference_pairs": 100,
+      "validation_h": 0.04235,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9737614099486664,
+      "stop_probability": 0.026238590051332996,
+      "false_stop_probability": 0.026238590051332996,
+      "mean_upper": 0.045004494114144006
+    },
+    {
+      "scenario": "shifted_validation_channel",
+      "reference_pairs": 100,
+      "validation_h": 0.06,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.854015932761514,
+      "stop_probability": 0.14598406723848598,
+      "false_stop_probability": 0.14598406723848598,
+      "mean_upper": 0.03163291197029042
+    },
+    {
+      "scenario": "separated_null",
+      "reference_pairs": 500,
+      "validation_h": 0.06,
+      "target_h": 0.06,
+      "true_gap": 0.0,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 1.000000000000001,
+      "stop_probability": 0.5265412378474055,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.010366768885031099
+    },
+    {
+      "scenario": "below_threshold",
+      "reference_pairs": 500,
+      "validation_h": 0.044,
+      "target_h": 0.044,
+      "true_gap": 0.008000000000000007,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9629643905043808,
+      "stop_probability": 0.05603481864384274,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.02661323092071729
+    },
+    {
+      "scenario": "above_threshold",
+      "reference_pairs": 500,
+      "validation_h": 0.04235,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.962516786845627,
+      "stop_probability": 0.037483213154372245,
+      "false_stop_probability": 0.037483213154372245,
+      "mean_upper": 0.028421206061384922
+    },
+    {
+      "scenario": "shifted_validation_channel",
+      "reference_pairs": 500,
+      "validation_h": 0.06,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.47345876215259564,
+      "stop_probability": 0.5265412378474055,
+      "false_stop_probability": 0.5265412378474055,
+      "mean_upper": 0.010366768885031099
+    },
+    {
+      "scenario": "separated_null",
+      "reference_pairs": 2000,
+      "validation_h": 0.06,
+      "target_h": 0.06,
+      "true_gap": 0.0,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 1.0000000000000013,
+      "stop_probability": 0.969384778727535,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.0017328587836971615
+    },
+    {
+      "scenario": "below_threshold",
+      "reference_pairs": 2000,
+      "validation_h": 0.044,
+      "target_h": 0.044,
+      "true_gap": 0.008000000000000007,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9517310651599169,
+      "stop_probability": 0.08851762845398906,
+      "false_stop_probability": 0.0,
+      "mean_upper": 0.017710161302977326
+    },
+    {
+      "scenario": "above_threshold",
+      "reference_pairs": 2000,
+      "validation_h": 0.04235,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.9574964323981461,
+      "stop_probability": 0.042503567601853864,
+      "false_stop_probability": 0.042503567601853864,
+      "mean_upper": 0.019723709137262728
+    },
+    {
+      "scenario": "shifted_validation_channel",
+      "reference_pairs": 2000,
+      "validation_h": 0.06,
+      "target_h": 0.04235,
+      "true_gap": 0.010200000000000006,
+      "sharp_marginal_only_upper": 0.06666666666666667,
+      "coverage": 0.030615221272466218,
+      "stop_probability": 0.969384778727535,
+      "false_stop_probability": 0.969384778727535,
+      "mean_upper": 0.0017328587836971615
+    }
+  ],
+  "channel_drift": [
+    {
+      "declared_radius": 0,
+      "source_h": 0.06,
+      "target_h": 0.04235,
+      "target_in_set": false,
+      "sharp_upper": 0.0,
+      "target_gap": 0.010200000000000006
+    },
+    {
+      "declared_radius": 0.01,
+      "source_h": 0.06,
+      "target_h": 0.04235,
+      "target_in_set": false,
+      "sharp_upper": 9.25185853854297e-18,
+      "target_gap": 0.010200000000000006
+    },
+    {
+      "declared_radius": 0.02,
+      "source_h": 0.06,
+      "target_h": 0.04235,
+      "target_in_set": true,
+      "sharp_upper": 0.013333333333333345,
+      "target_gap": 0.010200000000000006
+    },
+    {
+      "declared_radius": 0.06,
+      "source_h": 0.06,
+      "target_h": 0.04235,
+      "target_in_set": true,
+      "sharp_upper": 0.06666666666666667,
+      "target_gap": 0.010200000000000006
+    }
+  ],
+  "erased_bit_study": [
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 128,
+      "method": "ordinary_box",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.3061123791988639,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 128,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 12,
+      "false_stops": 0,
+      "median_upper": 0.17361825860834917,
+      "incompatible_regions": 2
+    },
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 512,
+      "method": "ordinary_box",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.10218294861180258,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 512,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 191,
+      "false_stops": 0,
+      "median_upper": 0.023178601191240756,
+      "incompatible_regions": 3
+    },
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 2048,
+      "method": "ordinary_box",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.030932324621042822,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "optimal",
+      "cases_and_controls_each": 2048,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.0,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 510,
+      "false_stops": 0,
+      "median_upper": 2e-12,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 128,
+      "method": "ordinary_box",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.41606126258616116,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 128,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.29410526581377394,
+      "incompatible_regions": 1
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 512,
+      "method": "ordinary_box",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.2236760721441308,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 512,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.15500537381238227,
+      "incompatible_regions": 1
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 2048,
+      "method": "ordinary_box",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.12064627888489769,
+      "incompatible_regions": 0
+    },
+    {
+      "scenario": "reversed",
+      "cases_and_controls_each": 2048,
+      "method": "known_rank_two_channel",
+      "true_gap": 0.014000000000000012,
+      "trials": 512,
+      "covered": 512,
+      "stopped": 0,
+      "false_stops": 0,
+      "median_upper": 0.0843583370080921,
+      "incompatible_regions": 1
+    }
+  ],
+  "assumption_counterexamples": {
+    "within_bin_signal": {
+      "binned_gap": 0.0,
+      "full_deployment_gap": 0.35
+    },
+    "preferential_verification": {
+      "true_gap": 0.4,
+      "incorrect_random_sampling_upper": 2e-12,
+      "valid_deterministic_completion_upper": 0.600000000002
+    }
+  }
+}

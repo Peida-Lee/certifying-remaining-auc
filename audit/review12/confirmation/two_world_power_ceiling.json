@@ -1,0 +1,319 @@
+{
+  "false_stop_limit": 0.05,
+  "two_world_gains": [
+    0.008984375000000044,
+    0.010026041666666652
+  ],
+  "changed_cells": [
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "results": [
+    {
+      "allocation": "proportional",
+      "fraction": 0.45,
+      "changed_cell_labels": [
+        265,
+        227
+      ],
+      "exact_two_world_power_ceiling": 0.31053410285582816,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "broad_equal",
+      "fraction": 0.45,
+      "changed_cell_labels": [
+        234,
+        220
+      ],
+      "exact_two_world_power_ceiling": 0.28240767360349656,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proxy_targeted_equal",
+      "fraction": 0.45,
+      "changed_cell_labels": [
+        482,
+        468
+      ],
+      "exact_two_world_power_ceiling": 0.9781497102907144,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "targeted_equal",
+      "fraction": 0.45,
+      "changed_cell_labels": [
+        482,
+        468
+      ],
+      "exact_two_world_power_ceiling": 0.9781497102907144,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "contrast",
+      "fraction": 0.45,
+      "changed_cell_labels": [
+        506,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proportional",
+      "fraction": 0.7,
+      "changed_cell_labels": [
+        412,
+        353
+      ],
+      "exact_two_world_power_ceiling": 0.615455692660721,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "broad_equal",
+      "fraction": 0.7,
+      "changed_cell_labels": [
+        366,
+        345
+      ],
+      "exact_two_world_power_ceiling": 0.5345562231734393,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 0,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proxy_targeted_equal",
+      "fraction": 0.7,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "targeted_equal",
+      "fraction": 0.7,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "contrast",
+      "fraction": 0.7,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proportional",
+      "fraction": 0.85,
+      "changed_cell_labels": [
+        501,
+        428
+      ],
+      "exact_two_world_power_ceiling": 0.9128999780931624,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 13,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "broad_equal",
+      "fraction": 0.85,
+      "changed_cell_labels": [
+        465,
+        439
+      ],
+      "exact_two_world_power_ceiling": 0.8839537658391697,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 27,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proxy_targeted_equal",
+      "fraction": 0.85,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "targeted_equal",
+      "fraction": 0.85,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "contrast",
+      "fraction": 0.85,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proportional",
+      "fraction": 0.95,
+      "changed_cell_labels": [
+        560,
+        479
+      ],
+      "exact_two_world_power_ceiling": 0.9999491988551145,
+      "used_false_stop_budget": 0.05,
+      "observed_stops": 199,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "broad_equal",
+      "fraction": 0.95,
+      "changed_cell_labels": [
+        558,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proxy_targeted_equal",
+      "fraction": 0.95,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "targeted_equal",
+      "fraction": 0.95,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "contrast",
+      "fraction": 0.95,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proportional",
+      "fraction": 0.99,
+      "changed_cell_labels": [
+        583,
+        499
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "broad_equal",
+      "fraction": 0.99,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "proxy_targeted_equal",
+      "fraction": 0.99,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "targeted_equal",
+      "fraction": 0.99,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    },
+    {
+      "allocation": "contrast",
+      "fraction": 0.99,
+      "changed_cell_labels": [
+        589,
+        504
+      ],
+      "exact_two_world_power_ceiling": 1.0,
+      "used_false_stop_budget": 0.0,
+      "observed_stops": 512,
+      "verification_trials": 512
+    }
+  ]
+}

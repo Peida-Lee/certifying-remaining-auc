@@ -1,0 +1,185 @@
+{
+  "protocol": {
+    "baseline": "first_oscillometric",
+    "added": "first_auscultatory",
+    "folds": 5,
+    "training_seed": 2611262240,
+    "shrinkage_grid": [
+      0,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "verification_seed": 2611262241,
+    "verification_paths": 512,
+    "verification_share": "0.90",
+    "threshold": "0.01",
+    "alpha": "0.05",
+    "training_rule": "Select the pseudo-count weight by the number of concordant within-fold case-control pairs, counting ties as one half. Break exact ties toward more shrinkage. Use only the original 1,543-person development roster. Refit once on that roster and keep the score fixed for all evaluation records.",
+    "evaluation_rule": "Compare the frozen refined score with the best coarse score on each feasible case table. Use equal verification quotas with capacity clipping at one fixed verification budget. Use one joint rectangular count region for all coarse ranks and both fixed refined scoring rules. The original R15 frame is a retrospective pilot. No participant in it qualifies as an independent external validation record for this experiment."
+  },
+  "training_people": 1543,
+  "audit_people": 2315,
+  "selected_weight": 2,
+  "development_fold_auc": {
+    "0": 0.7077232672428402,
+    "2": 0.707795288934079,
+    "4": 0.7073589222165735,
+    "8": 0.7060794780545671,
+    "16": 0.7036392136925945,
+    "32": 0.7021733604473818,
+    "64": 0.6998517200474496,
+    "128": 0.7002753770547365
+  },
+  "frozen_scores": {
+    "no_pooling": [
+      0.167621776504298,
+      0.3858695652173913,
+      0.75,
+      0.22727272727272727,
+      0.29856115107913667,
+      0.425,
+      0.5,
+      0.5227272727272727,
+      0.6481481481481481,
+      0.4813664596273292,
+      0.6761363636363636,
+      0.7916666666666666,
+      0.6195652173913043,
+      0.6261467889908257,
+      0.6267605633802817,
+      0.875,
+      0.7244897959183674,
+      0.6182266009852216
+    ],
+    "development_selected": [
+      0.1678876678876679,
+      0.38221884498480246,
+      0.48214285714285715,
+      0.22947699437272429,
+      0.2984410544627325,
+      0.4127358490566038,
+      0.5359999999999999,
+      0.5283333333333333,
+      0.6441379310344828,
+      0.48235308051258974,
+      0.6735950235950235,
+      0.7588251516822945,
+      0.6198385885885885,
+      0.6261466011466011,
+      0.6267431815377021,
+      0.7979002624671917,
+      0.7213215995059441,
+      0.6184751296331861
+    ]
+  },
+  "retrospective_exact_gain": {
+    "no_pooling": "1911/882536",
+    "development_selected": "1909/882536"
+  },
+  "retrospective_fixed_budget": {
+    "paths": 512,
+    "verified_people": 2084,
+    "quotas": [
+      [
+        287,
+        26
+      ],
+      [
+        130,
+        9
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        73,
+        4
+      ],
+      [
+        171,
+        14
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        162,
+        57
+      ],
+      [
+        97,
+        43
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        51,
+        21
+      ],
+      [
+        218,
+        94
+      ],
+      [
+        90,
+        33
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        64,
+        30
+      ],
+      [
+        219,
+        96
+      ]
+    ],
+    "scores": {
+      "no_pooling": {
+        "covered": 512,
+        "lower_exceeds_threshold": 0,
+        "upper_at_most_threshold": 512,
+        "lower_first_path": 0.0017427686958979666,
+        "upper_first_path": 0.0038720331293522767,
+        "lower_median": 0.000796792672470898,
+        "upper_median": 0.003121858241203716
+      },
+      "development_selected": {
+        "covered": 512,
+        "lower_exceeds_threshold": 0,
+        "upper_at_most_threshold": 512,
+        "lower_first_path": 0.0017405058497202155,
+        "upper_first_path": 0.0038697512121767426,
+        "lower_median": 0.0007945365346479507,
+        "upper_median": 0.003119583663251655
+      }
+    },
+    "full_coarse_order_checks_per_score": 16,
+    "unscreened_coarse_orders": 720
+  },
+  "external_status": "no eligible independent records supplied"
+}

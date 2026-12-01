@@ -1,0 +1,392 @@
+{
+  "alpha": 0.05,
+  "tolerance": 0.01,
+  "designs": [
+    {
+      "design": "two_states_two_strata",
+      "truth_tables": 398,
+      "possible_observations": 36,
+      "population": [
+        [
+          3,
+          4
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "sample_sizes": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "scores": [
+        0,
+        1
+      ],
+      "methods": {
+        "direct": {
+          "undercoverage": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        },
+        "hybrid": {
+          "undercoverage": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0,
+                1
+              ],
+              [
+                0,
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "design": "three_states_with_ties",
+      "truth_tables": 148,
+      "possible_observations": 48,
+      "population": [
+        [
+          4
+        ],
+        [
+          5
+        ],
+        [
+          4
+        ]
+      ],
+      "sample_sizes": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ]
+      ],
+      "scores": [
+        0,
+        0,
+        1
+      ],
+      "methods": {
+        "direct": {
+          "undercoverage": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ]
+          }
+        },
+        "hybrid": {
+          "undercoverage": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0
+              ],
+              [
+                0
+              ],
+              [
+                1
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0,
+            "exact_rate": "0",
+            "case_table": [
+              [
+                0
+              ],
+              [
+                1
+              ],
+              [
+                0
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "design": "two_states_interior_verification",
+      "truth_tables": 167,
+      "possible_observations": 81,
+      "population": [
+        [
+          12
+        ],
+        [
+          12
+        ]
+      ],
+      "sample_sizes": [
+        [
+          8
+        ],
+        [
+          8
+        ]
+      ],
+      "scores": [
+        0,
+        1
+      ],
+      "methods": {
+        "direct": {
+          "undercoverage": {
+            "rate": 0.010101010101010102,
+            "exact_rate": "1/99",
+            "case_table": [
+              [
+                5
+              ],
+              [
+                0
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0014284256708499133,
+            "exact_rate": "14/9801",
+            "case_table": [
+              [
+                5
+              ],
+              [
+                4
+              ]
+            ]
+          }
+        },
+        "hybrid": {
+          "undercoverage": {
+            "rate": 0.00202020202020202,
+            "exact_rate": "1/495",
+            "case_table": [
+              [
+                4
+              ],
+              [
+                0
+              ]
+            ]
+          },
+          "false_stop": {
+            "rate": 0.0005142332415059688,
+            "exact_rate": "14/27225",
+            "case_table": [
+              [
+                4
+              ],
+              [
+                3
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "known_total_design": {
+    "design": "empty_region_with_known_total",
+    "truth_tables": 11,
+    "possible_observations": 66,
+    "population": [
+      [
+        10
+      ],
+      [
+        10
+      ]
+    ],
+    "sample_sizes": [
+      [
+        10
+      ],
+      [
+        5
+      ]
+    ],
+    "scores": [
+      0,
+      1
+    ],
+    "methods": {
+      "direct": {
+        "undercoverage": {
+          "rate": 0.0,
+          "exact_rate": "0",
+          "case_table": [
+            [
+              0
+            ],
+            [
+              10
+            ]
+          ]
+        },
+        "false_stop": {
+          "rate": 0.0,
+          "exact_rate": "0",
+          "case_table": [
+            [
+              6
+            ],
+            [
+              4
+            ]
+          ]
+        }
+      },
+      "hybrid": {
+        "undercoverage": {
+          "rate": 0.0,
+          "exact_rate": "0",
+          "case_table": [
+            [
+              0
+            ],
+            [
+              10
+            ]
+          ]
+        },
+        "false_stop": {
+          "rate": 0.0,
+          "exact_rate": "0",
+          "case_table": [
+            [
+              6
+            ],
+            [
+              4
+            ]
+          ]
+        }
+      }
+    },
+    "known_case_total": 10,
+    "maximum_empty_region_probability": "1/126",
+    "review_example": {
+      "truth_counts": [
+        5,
+        5
+      ],
+      "observed_cases": [
+        5,
+        5
+      ],
+      "lower_cell_counts": [
+        5,
+        6
+      ],
+      "upper_cell_counts": [
+        5,
+        10
+      ],
+      "empty_region_observation_probability": "1/252",
+      "lower": 0.0,
+      "direct_upper": 1.0,
+      "certified_stop": false
+    }
+  },
+  "known_total_exceedance_example": {
+    "preregistered_case_total": 11,
+    "true_headroom": "12/143",
+    "compatible_smaller_headroom": "0",
+    "verification_observation_probability": "1/121968",
+    "observed_cases": [
+      0,
+      0
+    ],
+    "upper_cell_intervals": [
+      4,
+      4
+    ],
+    "upper_on_empty_region": 1.0
+  }
+}
