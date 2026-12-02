@@ -2,6 +2,8 @@
 
 This repository accompanies Peida Li’s paper *Certifying Remaining AUC with Selective Verification*. It computes an upper confidence bound on the AUC gain available above a frozen score for rankings that use the same declared inputs. It also implements fixed and sequential verification designs and paired comparisons with additional measurements.
 
+[Read the paper on arXiv (2612.01729)](https://arxiv.org/abs/2612.01729)
+
 ## Reproduce the results
 
 The reported environment uses Python 3.14.3 and the pinned packages in `requirements.txt`.
